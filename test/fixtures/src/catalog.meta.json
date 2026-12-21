@@ -1,0 +1,26 @@
+{
+  "minAppVersionCode": 1,
+  "categories": [
+    {
+      "id": "arcade",
+      "title": {
+        "de": "Arcade",
+        "en": "Arcade"
+      }
+    },
+    {
+      "id": "denken",
+      "title": {
+        "de": "Denken & Puzzle",
+        "en": "Puzzle"
+      }
+    },
+    {
+      "id": "leer",
+      "title": {
+        "de": "Leere Kategorie",
+        "en": "Empty category"
+      }
+    }
+  ]
+}

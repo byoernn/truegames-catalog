@@ -1,0 +1,63 @@
+{
+  "id": "fx-under-review",
+  "status": "under_review",
+  "type": "pwa",
+  "title": {
+    "de": "Fixture fx-under-review",
+    "en": "Fixture fx-under-review"
+  },
+  "description": {
+    "de": "Testeintrag für den Fixture-Katalog.",
+    "en": "Test entry for the fixture catalog."
+  },
+  "tags": {
+    "de": [
+      "Test"
+    ],
+    "en": [
+      "Test"
+    ]
+  },
+  "categories": [
+    "arcade"
+  ],
+  "developer": {
+    "name": "TrueGames Test",
+    "url": "https://example.org/"
+  },
+  "isOwnTitle": true,
+  "icon": "assets/fx-under-review/icon-512.webp",
+  "cover": "assets/fx-under-review/cover.webp",
+  "screenshots": [
+    "assets/fx-under-review/1.webp"
+  ],
+  "ageRating": {
+    "usk": 0
+  },
+  "durationMin": 5,
+  "orientation": "portrait",
+  "offline": true,
+  "inGameAds": false,
+  "iapCheckedAt": "2026-12-01",
+  "iapCheckedVersion": "1.0.0",
+  "license": null,
+  "permissionRef": null,
+  "sourceUrl": null,
+  "hostedBy": "self",
+  "featured": false,
+  "addedAt": "2026-10-01",
+  "web": {
+    "url": "https://fx-under-review.example.org/",
+    "allowedHosts": [
+      "fx-under-review.example.org"
+    ],
+    "storageProfile": "entry-fx-under-review"
+  },
+  "android": null,
+  "saveInfo": {
+    "de": "Spielstand nur auf diesem Gerät.",
+    "en": "Progress is stored on this device only."
+  },
+  "hasDemoOrLite": false,
+  "truegamesProgress": false
+}

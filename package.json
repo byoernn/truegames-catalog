@@ -1,0 +1,20 @@
+{
+  "name": "truegames-catalog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kuratierter, signierter Spielekatalog für die TrueGames-App",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "validate": "node tools/build.mjs --check",
+    "build": "node tools/build.mjs",
+    "verify": "node tools/verify.mjs",
+    "linkcheck": "node tools/linkcheck.mjs",
+    "keygen": "node tools/keygen.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  }
+}

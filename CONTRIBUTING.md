@@ -1,0 +1,50 @@
+# Kuratierung
+
+Jeder Eintrag muss alle Punkte erfüllen. Der PR enthält die abgehakte Liste (Vorlage:
+`.github/pull_request_template.md`). Grundlage: Spezifikation v3.2, Kapitel 9.
+
+## Aufnahmekriterien
+
+**Ohne Käufe**
+- [ ] Kein Echtgeld, keine Abos, keine kaufbare Währung, keine Spenden-Wall im Spiel.
+- [ ] Spielwährung (Gold, Credits) nur erspielbar.
+
+**Ohne Demo**
+- [ ] Vollständiges Spiel: keine gesperrten Inhalte, kein Zeitlimit, kein Hinweis auf eine kostenpflichtige Vollversion.
+- [ ] `hasDemoOrLite: false`.
+
+**Ohne Werbung und Tracking**
+- [ ] Keine Werbung im Spiel. Falls doch: nur dokumentiert, mit `inGameAds: true`, und nur für Fremdtitel nach Rücksprache.
+- [ ] Kein Analytics oder Tracking ohne eigene Consent-Lösung. Netzwerk-Tab beim Spielen prüfen.
+- [ ] Keine Schriften oder Skripte von Fremd-Hosts (Google Fonts, CDNs) bei eigenen Titeln.
+
+**Technik**
+- [ ] Läuft in der Android-WebView mit Touch (Testgerät oder Chrome-Geräteemulation).
+- [ ] `offline: true` nur, wenn das Spiel nach dem ersten Start ohne Netz startet (Service Worker).
+- [ ] `orientation` und `durationMin` stimmen.
+- [ ] `saveInfo` beschreibt ehrlich, wo der Spielstand liegt.
+- [ ] `truegamesProgress: true` nur, wenn das Spiel `localStorage['truegames.progress']` im Format v1 schreibt (Kap. 19.3).
+
+**Inhalt und Recht**
+- [ ] Inhalte höchstens USK 12; `ageRating.usk` gesetzt.
+- [ ] Eigener Titel (`isOwnTitle: true`) **oder** SPDX-Lizenz in `license` **oder** schriftliche Erlaubnis unter `docs/permissions/<id>.md` (`permissionRef`).
+- [ ] Keine fremden Marken in Titel, Icon oder Screenshots.
+- [ ] Keine HTML5-Portale mit eigenem Ad-SDK.
+
+## Prüfung dokumentieren
+
+- `iapCheckedAt` = Datum des Durchspielens, `iapCheckedVersion` = Version oder Commit des Spiels.
+- Re-Check spätestens nach 90 Tagen. Danach blendet die App das Siegel aus, und `validate` warnt ab Tag 75.
+- Eigene Spiele: bei jedem Release neu prüfen und `iapCheckedVersion` anheben.
+
+## Bilder
+
+- Nur WebP. Icon 512×512, höchstens 100 KB. Cover 16:9, mindestens 960 px breit, höchstens 300 KB.
+- Screenshots: 1 bis 8 Stück, kurze Seite ≥ 720 px, lange Seite ≤ 2400 px, je höchstens 400 KB.
+- Umwandeln zum Beispiel mit `cwebp -q 80 in.png -o out.webp` oder `convert in.png -quality 80 out.webp`.
+
+## Meldung „Käufe im Spiel“
+
+1. Sofort `status: "under_review"` setzen und mergen. Das Siegel verschwindet beim nächsten Abruf.
+2. Prüfen. Danach entweder `active` mit neuem `iapCheckedAt` oder `removed`.
+3. Notfall ohne Katalog-Build: id in `config/config.v1.json` → `blockedEntryIds`, `configVersion` + 1.

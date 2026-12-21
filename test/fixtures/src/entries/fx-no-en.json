@@ -1,0 +1,57 @@
+{
+  "id": "fx-no-en",
+  "status": "active",
+  "type": "pwa",
+  "title": {
+    "de": "Nur Deutsch"
+  },
+  "description": {
+    "de": "Dieser Eintrag hat keine englischen Texte."
+  },
+  "tags": {
+    "de": [
+      "Test"
+    ]
+  },
+  "categories": [
+    "arcade"
+  ],
+  "developer": {
+    "name": "TrueGames Test",
+    "url": "https://example.org/"
+  },
+  "isOwnTitle": true,
+  "icon": "assets/fx-no-en/icon-512.webp",
+  "cover": "assets/fx-no-en/cover.webp",
+  "screenshots": [
+    "assets/fx-no-en/1.webp"
+  ],
+  "ageRating": {
+    "usk": 0
+  },
+  "durationMin": 4,
+  "orientation": "portrait",
+  "offline": true,
+  "inGameAds": false,
+  "iapCheckedAt": "2026-12-01",
+  "iapCheckedVersion": "1.0.0",
+  "license": null,
+  "permissionRef": null,
+  "sourceUrl": null,
+  "hostedBy": "self",
+  "featured": false,
+  "addedAt": "2026-10-01",
+  "web": {
+    "url": "https://fx-no-en.example.org/",
+    "allowedHosts": [
+      "fx-no-en.example.org"
+    ],
+    "storageProfile": "entry-fx-no-en"
+  },
+  "android": null,
+  "saveInfo": {
+    "de": "Spielstand nur auf diesem Gerät."
+  },
+  "hasDemoOrLite": false,
+  "truegamesProgress": false
+}

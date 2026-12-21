@@ -1,0 +1,63 @@
+{
+  "id": "fx-featured",
+  "status": "active",
+  "type": "pwa",
+  "title": {
+    "de": "Spiel der Woche",
+    "en": "Game of the week"
+  },
+  "description": {
+    "de": "Testeintrag für den Fixture-Katalog.",
+    "en": "Test entry for the fixture catalog."
+  },
+  "tags": {
+    "de": [
+      "Test"
+    ],
+    "en": [
+      "Test"
+    ]
+  },
+  "categories": [
+    "arcade"
+  ],
+  "developer": {
+    "name": "TrueGames Test",
+    "url": "https://example.org/"
+  },
+  "isOwnTitle": true,
+  "icon": "assets/fx-featured/icon-512.webp",
+  "cover": "assets/fx-featured/cover.webp",
+  "screenshots": [
+    "assets/fx-featured/1.webp"
+  ],
+  "ageRating": {
+    "usk": 0
+  },
+  "durationMin": 5,
+  "orientation": "portrait",
+  "offline": true,
+  "inGameAds": false,
+  "iapCheckedAt": "2026-12-01",
+  "iapCheckedVersion": "1.0.0",
+  "license": null,
+  "permissionRef": null,
+  "sourceUrl": null,
+  "hostedBy": "self",
+  "featured": true,
+  "addedAt": "2026-12-15",
+  "web": {
+    "url": "https://fx-featured.example.org/",
+    "allowedHosts": [
+      "fx-featured.example.org"
+    ],
+    "storageProfile": "entry-fx-featured"
+  },
+  "android": null,
+  "saveInfo": {
+    "de": "Spielstand nur auf diesem Gerät.",
+    "en": "Progress is stored on this device only."
+  },
+  "hasDemoOrLite": false,
+  "truegamesProgress": true
+}

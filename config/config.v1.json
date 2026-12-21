@@ -1,0 +1,15 @@
+{
+  "configVersion": 1,
+  "ads": {
+    "enabled": false,
+    "banner": { "discover": false, "detail": false },
+    "interstitial": {
+      "enabled": false, "minActiveMinutes": 8, "cooldownMinutes": 15,
+      "maxPerHour": 2, "maxPerDay": 4, "graceHours": 48, "graceRounds": 3,
+      "afterRewardedMinutes": 30, "allowVideo": false
+    },
+    "rewarded": { "enabled": false, "maxPerDay": 4, "adFreeHours": 3 }
+  },
+  "blockedEntryIds": [],
+  "disableWebAddForHosts": []
+}

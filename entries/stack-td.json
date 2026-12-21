@@ -1,0 +1,42 @@
+{
+  "id": "stack-td",
+  "status": "active",
+  "type": "pwa",
+  "title": { "de": "Stack & Siege", "en": "Stack & Siege" },
+  "description": {
+    "de": "Dark-Fantasy-Tower-Defense trifft Kartenspiel: Baue Türme auf Runensockeln, lade deinen Stack mit Monstern und Zaubern und schick die Welle gegen die feindliche Burg. Story mit acht Kapiteln, Feldzug gegen die KI in vier Stufen und eine endlose Belagerung.",
+    "en": "Dark fantasy tower defense meets card game: build towers on rune sockets, load your stack with monsters and spells and send the wave against the enemy castle. Eight-chapter story, a campaign against the AI in four tiers and an endless siege."
+  },
+  "tags": { "de": ["Tower Defense", "Karten", "Story"], "en": ["Tower defense", "Cards", "Story"] },
+  "categories": ["strategie"],
+  "developer": { "name": "byoernn", "url": "https://github.com/byoernn" },
+  "isOwnTitle": true,
+  "icon": "assets/stack-td/icon-512.webp",
+  "cover": "assets/stack-td/cover.webp",
+  "screenshots": ["assets/stack-td/1.webp", "assets/stack-td/2.webp"],
+  "ageRating": { "usk": 12 },
+  "durationMin": 15,
+  "orientation": "any",
+  "offline": true,
+  "inGameAds": false,
+  "iapCheckedAt": "2026-12-21",
+  "iapCheckedVersion": "3536f56",
+  "license": null,
+  "permissionRef": null,
+  "sourceUrl": "https://github.com/byoernn/stack-td",
+  "hostedBy": "self",
+  "featured": false,
+  "addedAt": "2026-12-21",
+  "web": {
+    "url": "https://byoernn.github.io/stack-td/",
+    "allowedHosts": ["byoernn.github.io"],
+    "storageProfile": "entry-stack-td"
+  },
+  "android": null,
+  "saveInfo": {
+    "de": "Spielstand nur auf diesem Gerät (im Spiel gespeichert, nicht in TrueGames).",
+    "en": "Progress is stored on this device only (saved by the game, not by TrueGames)."
+  },
+  "hasDemoOrLite": false,
+  "truegamesProgress": false
+}

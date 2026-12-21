@@ -1,0 +1,63 @@
+{
+  "id": "fx-coming-soon",
+  "status": "coming_soon",
+  "type": "pwa",
+  "title": {
+    "de": "Fixture fx-coming-soon",
+    "en": "Fixture fx-coming-soon"
+  },
+  "description": {
+    "de": "Testeintrag für den Fixture-Katalog.",
+    "en": "Test entry for the fixture catalog."
+  },
+  "tags": {
+    "de": [
+      "Test"
+    ],
+    "en": [
+      "Test"
+    ]
+  },
+  "categories": [
+    "arcade"
+  ],
+  "developer": {
+    "name": "TrueGames Test",
+    "url": "https://example.org/"
+  },
+  "isOwnTitle": true,
+  "icon": "assets/fx-coming-soon/icon-512.webp",
+  "cover": "assets/fx-coming-soon/cover.webp",
+  "screenshots": [
+    "assets/fx-coming-soon/1.webp"
+  ],
+  "ageRating": {
+    "usk": 0
+  },
+  "durationMin": 5,
+  "orientation": "portrait",
+  "offline": true,
+  "inGameAds": false,
+  "iapCheckedAt": "2026-12-01",
+  "iapCheckedVersion": "1.0.0",
+  "license": null,
+  "permissionRef": null,
+  "sourceUrl": null,
+  "hostedBy": "self",
+  "featured": false,
+  "addedAt": "2026-12-20",
+  "web": {
+    "url": "https://fx-coming-soon.example.org/",
+    "allowedHosts": [
+      "fx-coming-soon.example.org"
+    ],
+    "storageProfile": "entry-fx-coming-soon"
+  },
+  "android": null,
+  "saveInfo": {
+    "de": "Spielstand nur auf diesem Gerät.",
+    "en": "Progress is stored on this device only."
+  },
+  "hasDemoOrLite": false,
+  "truegamesProgress": false
+}

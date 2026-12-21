@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://truegames.example/schema/catalog.v1.schema.json",
+  "title": "TrueGames Katalog v1",
+  "description": "Maßgebliches Schema für catalog.v1.json (Spezifikation v3.2, Kap. 7.4 und Anhang A). Unbekannte Felder sind nicht erlaubt, damit Tippfehler in der CI auffallen. Der Client ignoriert unbekannte Felder trotzdem (Vorwärtskompatibilität innerhalb von Major 1).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "catalogVersion", "generatedAt", "expiresAt", "minAppVersionCode", "categories", "entries"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "catalogVersion": { "type": "integer", "minimum": 0 },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "expiresAt": { "type": "string", "format": "date-time" },
+    "minAppVersionCode": { "type": "integer", "minimum": 1 },
+    "categories": { "type": "array", "items": { "$ref": "#/$defs/category" }, "uniqueItems": true },
+    "entries": { "type": "array", "items": { "$ref": "#/$defs/entry" } }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9](?:[a-z0-9-]{0,38}[a-z0-9])?$" },
+    "date": { "type": "string", "format": "date" },
+    "locText": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["de"],
+      "properties": {
+        "de": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 }
+      }
+    },
+    "locShort": {
+      "allOf": [{ "$ref": "#/$defs/locText" }],
+      "properties": { "de": { "maxLength": 40 }, "en": { "maxLength": 40 } }
+    },
+    "locTags": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["de"],
+      "properties": {
+        "de": { "$ref": "#/$defs/tagList" },
+        "en": { "$ref": "#/$defs/tagList" }
+      }
+    },
+    "tagList": { "type": "array", "maxItems": 6, "uniqueItems": true, "items": { "type": "string", "minLength": 1, "maxLength": 24 } },
+    "assetPath": { "type": "string", "pattern": "^assets/[a-z0-9-]+/[a-z0-9._-]+\\.webp$" },
+    "httpsUrl": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "host": { "type": "string", "pattern": "^(?=.{1,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\\.)+[a-z]{2,63}$" },
+    "category": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "$ref": "#/$defs/locShort" }
+      }
+    },
+    "web": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url", "allowedHosts", "storageProfile"],
+      "properties": {
+        "url": { "$ref": "#/$defs/httpsUrl" },
+        "allowedHosts": { "type": "array", "minItems": 1, "maxItems": 8, "uniqueItems": true, "items": { "$ref": "#/$defs/host" } },
+        "storageProfile": { "type": "string", "pattern": "^entry-[a-z0-9-]+$" }
+      }
+    },
+    "android": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["packageName", "playUrl"],
+      "properties": {
+        "packageName": { "type": "string", "pattern": "^[a-zA-Z][a-zA-Z0-9_]*(\\.[a-zA-Z][a-zA-Z0-9_]*)+$" },
+        "playUrl": { "type": "string", "pattern": "^https://play\\.google\\.com/store/apps/details\\?id=[a-zA-Z0-9._]+$" }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "status", "type", "title", "description", "tags", "categories", "developer", "isOwnTitle",
+        "icon", "cover", "screenshots", "ageRating", "durationMin", "orientation", "offline", "inGameAds",
+        "iapCheckedAt", "iapCheckedVersion", "license", "permissionRef", "sourceUrl", "hostedBy", "featured",
+        "addedAt", "web", "android", "saveInfo", "hasDemoOrLite"
+      ],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "status": { "enum": ["active", "coming_soon", "under_review", "removed"] },
+        "type": { "enum": ["web", "pwa", "android"] },
+        "title": { "allOf": [{ "$ref": "#/$defs/locText" }], "properties": { "de": { "maxLength": 50 }, "en": { "maxLength": 50 } } },
+        "description": { "allOf": [{ "$ref": "#/$defs/locText" }], "properties": { "de": { "maxLength": 600 }, "en": { "maxLength": 600 } } },
+        "tags": { "$ref": "#/$defs/locTags" },
+        "categories": { "type": "array", "minItems": 1, "maxItems": 3, "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
+        "developer": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name"],
+          "properties": {
+            "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+            "url": { "$ref": "#/$defs/httpsUrl" }
+          }
+        },
+        "isOwnTitle": { "type": "boolean" },
+        "icon": { "$ref": "#/$defs/assetPath" },
+        "cover": { "$ref": "#/$defs/assetPath" },
+        "screenshots": { "type": "array", "minItems": 1, "maxItems": 8, "uniqueItems": true, "items": { "$ref": "#/$defs/assetPath" } },
+        "ageRating": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["usk"],
+          "properties": { "usk": { "enum": [0, 6, 12] } },
+          "description": "Kuratierung lässt nur Inhalte bis USK 12 zu (Kap. 9)."
+        },
+        "durationMin": { "type": "integer", "minimum": 1, "maximum": 240, "description": "Typische Dauer einer Runde in Minuten." },
+        "orientation": { "enum": ["portrait", "landscape", "any"] },
+        "offline": { "type": "boolean", "description": "Nach dem ersten Start ohne Netz startbar." },
+        "inGameAds": { "type": "boolean" },
+        "iapCheckedAt": { "$ref": "#/$defs/date" },
+        "iapCheckedVersion": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "license": { "type": ["string", "null"], "minLength": 1, "maxLength": 80, "description": "SPDX-Ausdruck." },
+        "permissionRef": { "type": ["string", "null"], "pattern": "^docs/permissions/[a-z0-9._-]+\\.md$", "description": "Pfad zur dokumentierten schriftlichen Erlaubnis im Repo." },
+        "sourceUrl": { "oneOf": [{ "$ref": "#/$defs/httpsUrl" }, { "type": "null" }] },
+        "hostedBy": { "enum": ["self", "developer"] },
+        "featured": { "type": "boolean" },
+        "addedAt": { "$ref": "#/$defs/date" },
+        "web": { "oneOf": [{ "$ref": "#/$defs/web" }, { "type": "null" }] },
+        "android": { "oneOf": [{ "$ref": "#/$defs/android" }, { "type": "null" }] },
+        "saveInfo": { "allOf": [{ "$ref": "#/$defs/locText" }], "properties": { "de": { "maxLength": 160 }, "en": { "maxLength": 160 } } },
+        "hasDemoOrLite": { "const": false, "description": "Kuratierungsregel: nur vollständige Spiele." },
+        "truegamesProgress": { "type": "boolean", "default": false, "description": "TrueGames darf localStorage['truegames.progress'] lesen (Kap. 19.3)." }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "type": { "const": "android" } } },
+          "then": { "properties": { "android": { "type": "object" }, "web": { "type": "null" }, "truegamesProgress": { "const": false } } },
+          "else": { "properties": { "web": { "type": "object" }, "android": { "type": "null" } } }
+        },
+        {
+          "if": { "properties": { "isOwnTitle": { "const": false } } },
+          "then": {
+            "anyOf": [
+              { "properties": { "license": { "type": "string" } } },
+              { "properties": { "permissionRef": { "type": "string" } } }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

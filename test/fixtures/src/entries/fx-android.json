@@ -1,0 +1,60 @@
+{
+  "id": "fx-android",
+  "status": "active",
+  "type": "android",
+  "title": {
+    "de": "Fixture fx-android",
+    "en": "Fixture fx-android"
+  },
+  "description": {
+    "de": "Testeintrag für den Fixture-Katalog.",
+    "en": "Test entry for the fixture catalog."
+  },
+  "tags": {
+    "de": [
+      "Test"
+    ],
+    "en": [
+      "Test"
+    ]
+  },
+  "categories": [
+    "arcade"
+  ],
+  "developer": {
+    "name": "TrueGames Test",
+    "url": "https://example.org/"
+  },
+  "isOwnTitle": false,
+  "icon": "assets/fx-android/icon-512.webp",
+  "cover": "assets/fx-android/cover.webp",
+  "screenshots": [
+    "assets/fx-android/1.webp"
+  ],
+  "ageRating": {
+    "usk": 0
+  },
+  "durationMin": 5,
+  "orientation": "portrait",
+  "offline": true,
+  "inGameAds": false,
+  "iapCheckedAt": "2026-12-01",
+  "iapCheckedVersion": "1.0.0",
+  "license": "MIT",
+  "permissionRef": null,
+  "sourceUrl": "https://example.org/source",
+  "hostedBy": "developer",
+  "featured": false,
+  "addedAt": "2026-10-01",
+  "web": null,
+  "android": {
+    "packageName": "org.example.truegames.fixture",
+    "playUrl": "https://play.google.com/store/apps/details?id=org.example.truegames.fixture"
+  },
+  "saveInfo": {
+    "de": "Spielstand nur auf diesem Gerät.",
+    "en": "Progress is stored on this device only."
+  },
+  "hasDemoOrLite": false,
+  "truegamesProgress": false
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://truegames.example/schema/config.v1.schema.json",
+  "title": "TrueGames Remote-Config v1",
+  "description": "Spezifikation v3.2, Kap. 5.8. Der Client klemmt alle Werte gegen die eingebaute Charta: Remote darf nur verschärfen. Im Modus A (MVP, werbefrei) steht ads.enabled auf false.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["configVersion", "ads", "blockedEntryIds", "disableWebAddForHosts"],
+  "properties": {
+    "configVersion": { "type": "integer", "minimum": 1 },
+    "ads": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["enabled", "banner", "interstitial", "rewarded"],
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "banner": {
+          "type": "object", "additionalProperties": false, "required": ["discover", "detail"],
+          "properties": { "discover": { "type": "boolean" }, "detail": { "type": "boolean" } }
+        },
+        "interstitial": {
+          "type": "object", "additionalProperties": false,
+          "required": ["enabled", "minActiveMinutes", "cooldownMinutes", "maxPerHour", "maxPerDay", "graceHours", "graceRounds", "afterRewardedMinutes", "allowVideo"],
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "minActiveMinutes": { "type": "integer", "minimum": 0 },
+            "cooldownMinutes": { "type": "integer", "minimum": 0 },
+            "maxPerHour": { "type": "integer", "minimum": 0 },
+            "maxPerDay": { "type": "integer", "minimum": 0 },
+            "graceHours": { "type": "integer", "minimum": 0 },
+            "graceRounds": { "type": "integer", "minimum": 0 },
+            "afterRewardedMinutes": { "type": "integer", "minimum": 0 },
+            "allowVideo": { "type": "boolean" }
+          }
+        },
+        "rewarded": {
+          "type": "object", "additionalProperties": false, "required": ["enabled", "maxPerDay", "adFreeHours"],
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "maxPerDay": { "type": "integer", "minimum": 0 },
+            "adFreeHours": { "type": "integer", "minimum": 0 }
+          }
+        }
+      }
+    },
+    "blockedEntryIds": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9-]{1,40}$" } },
+    "disableWebAddForHosts": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9.-]{1,253}$" } }
+  }
+}
