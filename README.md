@@ -62,22 +62,24 @@ und nie in einen Chat.
    ```bash
    node tools/keygen.mjs catalog-1   # aktiv  → Secret CATALOG_SIGNING_KEY
    node tools/keygen.mjs catalog-2   # Reserve → nur offline aufbewahren, Secret NICHT setzen
-   node tools/keygen.mjs config-1    # → Secret CONFIG_SIGNING_KEY
+   node tools/keygen.mjs config-1    # optional → Secret CONFIG_SIGNING_KEY
    git add keys/*.pub
    ```
 2. GitHub → Settings → Environments → `release` anlegen, Secrets `CATALOG_SIGNING_KEY`
-   und `CONFIG_SIGNING_KEY` dort speichern (optional „Required reviewers“).
-3. Hosting wählen und Repository-Variablen setzen:
+   (optional `CONFIG_SIGNING_KEY`) dort speichern. Ohne Config-Schlüssel wird keine
+   `config.v1.json` veröffentlicht; die App nutzt dann ihre Standardwerte.
+3. Hosting: Ohne Variablen veröffentlicht die CI auf **GitHub Pages** unter
+   `https://byoernn.github.io/truegames-catalog/`. Variablen nur für Abweichungen:
    - **Cloudflare Pages** (kostenlos, auch für private Repos): `DEPLOY_TARGET=cloudflare`,
      `CLOUDFLARE_PROJECT=<projekt>`, Secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`.
-   - **GitHub Pages**: `DEPLOY_TARGET=github-pages`. Für private Repos ist dafür ein
+   - **GitHub Pages** (Standard): Für private Repos ist dafür ein
      kostenpflichtiger Plan nötig; ein öffentliches Repo geht kostenlos. Die Spezifikation sieht
      ohnehin ein öffentliches Repo vor (Transparenz). Unter Settings → Pages „GitHub Actions“ als Quelle wählen.
-   - `CATALOG_BASE_URL=https://katalog.<domain>/` für die Nachprüfung nach dem Deploy,
+   - `CATALOG_BASE_URL` für die Nachprüfung nach dem Deploy (Standard: die GitHub-Pages-Adresse),
      optional `CATALOG_DOMAIN=katalog.<domain>` für die CNAME-Datei (nur GitHub Pages).
 4. Beide öffentlichen Katalog-Schlüssel und den Config-Schlüssel in die App einbetten.
 
-Solange `DEPLOY_TARGET` nicht gesetzt ist, prüft die CI nur und veröffentlicht nichts.
+Mit `DEPLOY_TARGET=none` prüft die CI nur und veröffentlicht nichts.
 
 ## Offene Punkte vor dem Launch
 

@@ -76,6 +76,9 @@ for (const [name, envName, data] of [['catalog', 'CATALOG_SIGNING_KEY', bytes], 
   const material = process.env[envName];
   if (!material) {
     if (opt.unsigned || opt.fallback) { log(`⚠ ${envName} nicht gesetzt – ${name} bleibt unsigniert.`); continue; }
+    // Without a config key the config is simply not published: the app keeps its
+    // built-in defaults (Modus A has nothing remote to steer).
+    if (name === 'config') { log(`⚠ ${envName} nicht gesetzt – config.v1.json wird nicht veröffentlicht, die App nutzt ihre Standardwerte.`); continue; }
     fail(`${envName} nicht gesetzt. Für lokale Tests --unsigned verwenden.`);
   }
   const key = privateKeyFrom(material);
@@ -89,7 +92,7 @@ rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
 writeFileSync(join(out, 'catalog.v1.json'), bytes);
 if (sigs.catalog) writeFileSync(join(out, 'catalog.v1.json.sig'), `${sigs.catalog}\n`);
-if (configBytes) writeFileSync(join(out, 'config.v1.json'), configBytes);
+if (configBytes && (sigs.config || opt.unsigned)) writeFileSync(join(out, 'config.v1.json'), configBytes);
 if (sigs.config) writeFileSync(join(out, 'config.v1.json.sig'), `${sigs.config}\n`);
 
 const assets = new Set(catalog.entries.flatMap((e) => [e.icon, e.cover, ...e.screenshots]));

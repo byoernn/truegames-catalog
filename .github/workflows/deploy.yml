@@ -6,11 +6,12 @@ name: Katalog signieren & veröffentlichen
 # Einrichtung (einmalig, siehe README):
 #   1. Environment "release" anlegen (Required Reviewer optional).
 #   2. Secrets im Environment: CATALOG_SIGNING_KEY, CONFIG_SIGNING_KEY.
-#   3. Repository-Variable DEPLOY_TARGET = github-pages | cloudflare
-#      und CATALOG_BASE_URL = https://katalog.<domain>/ (für die Nachprüfung).
+#   3. Optional: Repository-Variable DEPLOY_TARGET = github-pages (Standard) | cloudflare | none
+#      und CATALOG_BASE_URL (Standard https://byoernn.github.io/truegames-catalog/).
+#      Ohne CONFIG_SIGNING_KEY wird keine config.v1.json veröffentlicht.
 #   4. Für cloudflare: Secrets CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID,
 #      Variable CLOUDFLARE_PROJECT (Pages-Projektname).
-# Solange DEPLOY_TARGET fehlt, wird nur geprüft und nichts veröffentlicht.
+# Mit DEPLOY_TARGET = none wird nur geprüft und nichts veröffentlicht.
 
 on:
   push:
@@ -43,7 +44,7 @@ jobs:
 
   build:
     needs: check
-    if: vars.DEPLOY_TARGET != ''
+    if: vars.DEPLOY_TARGET != 'none'
     runs-on: ubuntu-latest
     environment: release
     steps:
@@ -62,7 +63,7 @@ jobs:
       - name: Signatur lokal prüfen
         run: npm run verify -- dist
       - uses: actions/upload-pages-artifact@v3
-        if: vars.DEPLOY_TARGET == 'github-pages'
+        if: (vars.DEPLOY_TARGET || 'github-pages') == 'github-pages'
         with:
           path: dist
       - uses: actions/upload-artifact@v4
@@ -74,7 +75,7 @@ jobs:
 
   deploy-pages:
     needs: build
-    if: vars.DEPLOY_TARGET == 'github-pages'
+    if: (vars.DEPLOY_TARGET || 'github-pages') == 'github-pages'
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -104,7 +105,7 @@ jobs:
 
   verify-live:
     needs: [deploy-pages, deploy-cloudflare]
-    if: always() && vars.CATALOG_BASE_URL != '' && (needs.deploy-pages.result == 'success' || needs.deploy-cloudflare.result == 'success')
+    if: always() && (needs.deploy-pages.result == 'success' || needs.deploy-cloudflare.result == 'success')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -116,4 +117,4 @@ jobs:
       - name: Veröffentlichten Katalog wie die App prüfen
         run: |
           sleep 30
-          npm run verify -- "${{ vars.CATALOG_BASE_URL }}"
+          npm run verify -- "${{ (vars.CATALOG_BASE_URL || 'https://byoernn.github.io/truegames-catalog/') }}"
