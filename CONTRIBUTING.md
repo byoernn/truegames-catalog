@@ -27,6 +27,7 @@ Jeder Eintrag muss alle Punkte erfüllen. Der PR enthält die abgehakte Liste (V
 
 **Inhalt und Recht**
 - [ ] Inhalte höchstens USK 12; `ageRating.usk` gesetzt.
+- [ ] Ab `usk: 6`: Das Spiel zeigt selbst einen Hinweis zur Altersfreigabe bzw. zu seinen Inhalten (z. B. auf dem Startbildschirm oder unter „Info“). TrueGames ist ab 13 freigegeben; die Altersangabe im Katalog ersetzt den Hinweis im Spiel nicht.
 - [ ] Eigener Titel (`isOwnTitle: true`) **oder** SPDX-Lizenz in `license` **oder** schriftliche Erlaubnis unter `docs/permissions/<id>.md` (`permissionRef`).
 - [ ] Keine fremden Marken in Titel, Icon oder Screenshots.
 - [ ] Keine HTML5-Portale mit eigenem Ad-SDK.
