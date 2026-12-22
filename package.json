@@ -10,6 +10,7 @@
     "build": "node tools/build.mjs",
     "verify": "node tools/verify.mjs",
     "linkcheck": "node tools/linkcheck.mjs",
+    "check-progress": "node tools/check-progress.mjs",
     "keygen": "node tools/keygen.mjs",
     "test": "node --test \"test/*.test.mjs\""
   },
