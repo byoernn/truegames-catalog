@@ -23,7 +23,7 @@ Jeder Eintrag muss alle Punkte erfüllen. Der PR enthält die abgehakte Liste (V
 - [ ] `offline: true` nur, wenn das Spiel nach dem ersten Start ohne Netz startet (Service Worker).
 - [ ] `orientation` und `durationMin` stimmen.
 - [ ] `saveInfo` beschreibt ehrlich, wo der Spielstand liegt.
-- [ ] `truegamesProgress: true` nur, wenn das Spiel `localStorage['truegames.progress']` im Format v1 schreibt (Kap. 19.3).
+- [ ] `truegamesProgress: true` nur, wenn das Spiel `localStorage['truegames.progress']` im Format v1 schreibt (Kap. 19.3, Beschreibung in [`docs/progress.md`](docs/progress.md)) und eine echte Datei aus dem Spiel `npm run check-progress -- <datei>` besteht.
 
 **Inhalt und Recht**
 - [ ] Inhalte höchstens USK 12; `ageRating.usk` gesetzt.
