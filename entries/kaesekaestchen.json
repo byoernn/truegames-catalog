@@ -34,8 +34,8 @@
   },
   "android": null,
   "saveInfo": {
-    "de": "Lokale Partien nur auf diesem Gerät. Online-Partien liegen bis 7 Tage nach dem Ende auf dem Spielserver.",
-    "en": "Local games stay on this device. Online games are kept on the game server until 7 days after they end."
+    "de": "Lokale Partien nur auf diesem Gerät. Online-Partien bis 7 Tage nach dem Ende auf dem Spielserver. Anmeldung freiwillig, Konto im Spiel löschbar.",
+    "en": "Local games stay on this device. Online games are kept on the server until 7 days after they end. Sign-in is optional; delete your account in the game."
   },
   "hasDemoOrLite": false,
   "truegamesProgress": true
