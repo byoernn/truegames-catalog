@@ -28,8 +28,8 @@
   "featured": false,
   "addedAt": "2026-12-21",
   "web": {
-    "url": "https://byoernn.github.io/polimetris/",
-    "allowedHosts": ["byoernn.github.io"],
+    "url": "https://polimetris.byoernn.workers.dev/",
+    "allowedHosts": ["polimetris.byoernn.workers.dev"],
     "storageProfile": "entry-polimetris"
   },
   "android": null,
