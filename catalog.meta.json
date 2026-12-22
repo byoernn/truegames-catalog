@@ -3,6 +3,7 @@
   "categories": [
     { "id": "arcade", "title": { "de": "Arcade", "en": "Arcade" } },
     { "id": "strategie", "title": { "de": "Strategie", "en": "Strategy" } },
-    { "id": "denken", "title": { "de": "Denken & Puzzle", "en": "Puzzle" } }
+    { "id": "denken", "title": { "de": "Denken & Puzzle", "en": "Puzzle" } },
+    { "id": "abenteuer", "title": { "de": "Abenteuer", "en": "Adventure" } }
   ]
 }
