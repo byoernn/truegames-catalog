@@ -1,0 +1,42 @@
+{
+  "id": "kaesekaestchen",
+  "status": "active",
+  "type": "pwa",
+  "title": { "de": "Käsekästchen", "en": "Dots and Boxes" },
+  "description": {
+    "de": "Das Spiel vom karierten Blatt: Zieht abwechselnd Striche zwischen Punkten. Wer ein Kästchen schließt, bekommt es und zieht noch einmal. Beliebig viele Personen an einem Gerät, gegen vier KI-Stufen bis zum Rechenmeister oder online per Einladungslink. Frei geformte Felder wie Herz, Stern oder Ring, Kuli-Farben und Karopapier-Optik. Läuft offline.",
+    "en": "The classic pen-and-paper game: take turns drawing lines between dots. Close a box to claim it and draw again. Any number of players on one device, against four AI levels, or online via an invite link. Freely shaped boards such as heart, star or ring, pen colours and squared-paper look. Works offline."
+  },
+  "tags": { "de": ["Klassiker", "Strategie", "Mehrspieler", "KI"], "en": ["Classic", "Strategy", "Multiplayer", "AI"] },
+  "categories": ["denken", "strategie"],
+  "developer": { "name": "byoernn", "url": "https://github.com/byoernn" },
+  "isOwnTitle": true,
+  "icon": "assets/kaesekaestchen/icon-512.webp",
+  "cover": "assets/kaesekaestchen/cover.webp",
+  "screenshots": ["assets/kaesekaestchen/1.webp", "assets/kaesekaestchen/2.webp", "assets/kaesekaestchen/3.webp"],
+  "ageRating": { "usk": 0 },
+  "durationMin": 10,
+  "orientation": "any",
+  "offline": true,
+  "inGameAds": false,
+  "iapCheckedAt": "2026-12-22",
+  "iapCheckedVersion": "v0.5.0",
+  "license": null,
+  "permissionRef": null,
+  "sourceUrl": null,
+  "hostedBy": "self",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "web": {
+    "url": "https://kaesekaestchen.byoernn.workers.dev/",
+    "allowedHosts": ["kaesekaestchen.byoernn.workers.dev"],
+    "storageProfile": "entry-kaesekaestchen"
+  },
+  "android": null,
+  "saveInfo": {
+    "de": "Lokale Partien nur auf diesem Gerät. Online-Partien liegen bis 7 Tage nach dem Ende auf dem Spielserver.",
+    "en": "Local games stay on this device. Online games are kept on the game server until 7 days after they end."
+  },
+  "hasDemoOrLite": false,
+  "truegamesProgress": true
+}
