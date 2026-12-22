@@ -101,5 +101,9 @@ Konsole der Entwicklerwerkzeuge. Das Skript meldet Fehler, bei denen die App die
 und Warnungen für Werte, die die App verwirft. Es ist an zwei Stellen strenger als die App:
 Zahlen müssen JSON-Zahlen sein, und `achievements` und `stats` müssen den richtigen Typ haben.
 
+Für Editoren und eigene Prüfungen gibt es das JSON-Schema
+[`schema/progress.v1.schema.json`](../schema/progress.v1.schema.json) (Draft 2020-12). Es kann
+nicht alles prüfen: Größe, doppelte `id` und Zeitpunkte in der Zukunft prüft nur das Skript.
+
 `truegamesProgress: true` im Katalog-Eintrag nur setzen, wenn eine echte Datei aus dem Spiel
 diese Prüfung besteht.
