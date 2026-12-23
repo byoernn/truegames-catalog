@@ -1,0 +1,42 @@
+{
+  "id": "deswuerfelswege",
+  "status": "active",
+  "type": "pwa",
+  "title": { "de": "Des Würfels Wege", "en": "Des Würfels Wege" },
+  "description": {
+    "de": "Würfel-Abenteuer mit der Ratte Pip, mit einer Hand spielbar. Leg fünf Würfel auf Angriff, Deckung, Bewegung oder Kniff, klebe neue Seiten auf und bau deinen Würfelsatz Kampf für Kampf aus. Drei Orte der Stadt mit Wächtern, vier Rollen, Schwierigkeit 0 bis 10 und jeden Tag ein Streifzug, der für alle gleich ist. Läuft offline.",
+    "en": "A dice adventure with Pip the rat, playable with one hand. Place five dice on attack, block, move or trick, stick new faces on and grow your dice set fight by fight. Three places in town with guardians, four roles, difficulty 0 to 10 and a daily run that is the same for everyone. Works offline."
+  },
+  "tags": { "de": ["Würfel", "Roguelite", "Einhändig", "Täglich"], "en": ["Dice", "Roguelite", "One-handed", "Daily"] },
+  "categories": ["strategie", "abenteuer"],
+  "developer": { "name": "byoernn", "url": "https://github.com/byoernn" },
+  "isOwnTitle": true,
+  "icon": "assets/deswuerfelswege/icon-512.webp",
+  "cover": "assets/deswuerfelswege/cover.webp",
+  "screenshots": ["assets/deswuerfelswege/1.webp", "assets/deswuerfelswege/2.webp", "assets/deswuerfelswege/3.webp", "assets/deswuerfelswege/4.webp"],
+  "ageRating": { "usk": 6 },
+  "durationMin": 15,
+  "orientation": "portrait",
+  "offline": true,
+  "inGameAds": false,
+  "iapCheckedAt": "2026-12-22",
+  "iapCheckedVersion": "v0.7.1",
+  "license": null,
+  "permissionRef": null,
+  "sourceUrl": "https://github.com/byoernn/deswuerfelswege",
+  "hostedBy": "self",
+  "featured": false,
+  "addedAt": "2026-12-22",
+  "web": {
+    "url": "https://deswuerfelswege.byoernn.workers.dev/",
+    "allowedHosts": ["deswuerfelswege.byoernn.workers.dev"],
+    "storageProfile": "entry-deswuerfelswege"
+  },
+  "android": null,
+  "saveInfo": {
+    "de": "Spielstand nur auf diesem Gerät. Unter „Info“ als Datei sicherbar und löschbar. Keine Anmeldung, kein Server.",
+    "en": "Progress stays on this device. Save it as a file or delete it under “Info”. No sign-in, no server."
+  },
+  "hasDemoOrLite": false,
+  "truegamesProgress": true
+}
