@@ -28,8 +28,8 @@
   "featured": true,
   "addedAt": "2026-12-21",
   "web": {
-    "url": "https://byoernn.github.io/querschlaeger-space-shooter/",
-    "allowedHosts": ["byoernn.github.io"],
+    "url": "https://querschlaeger.byoernn.workers.dev/",
+    "allowedHosts": ["querschlaeger.byoernn.workers.dev"],
     "storageProfile": "entry-querschlaeger"
   },
   "android": null,
