@@ -7,6 +7,8 @@ geprüftes, vollständiges Spiel. Die CI prüft jeden Eintrag gegen Schema und K
 setzt daraus `catalog.v1.json` zusammen, signiert die Datei mit Ed25519 und veröffentlicht sie.
 Die App akzeptiert nur Kataloge mit gültiger Signatur und höherer Version.
 
+Status: im Betrieb, 5 Spiele, veröffentlicht unter `https://byoernn.github.io/truegames-catalog/`.
+
 ## Aufbau
 
 | Pfad | Inhalt |
@@ -81,11 +83,6 @@ und nie in einen Chat.
 
 Mit `DEPLOY_TARGET=none` prüft die CI nur und veröffentlicht nichts.
 
-## Offene Punkte vor dem Launch
+## Dokumentation
 
-- [ ] Eigene Domain; jedes eigene Spiel auf eigener Subdomain (Kap. 7.6, Release-Blocker). Die
-      Einträge zeigen noch auf `byoernn.github.io`. `validate` warnt deshalb.
-- [ ] Stack & Siege lädt Schriften noch von Google Fonts. Lokal einbinden wie bei Querschläger.
-- [ ] Cover von Querschläger ist ein Platzhalter.
-- [ ] Kuratierungs-Durchgang beider Spiele durch den Inhaber bestätigen (`iapCheckedAt`).
-- [ ] Startkatalog auf ≥ 20 Titel ausbauen (≥ 10 offline, ≥ 15 auf eigener Domain).
+Übersicht und offene Punkte: [docs/README.md](docs/README.md). Architektur nach arc42: [docs/architektur.md](docs/architektur.md).
