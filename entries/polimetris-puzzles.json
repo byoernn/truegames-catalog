@@ -46,7 +46,7 @@
   "offline": true,
   "inGameAds": false,
   "iapCheckedAt": "2026-12-25",
-  "iapCheckedVersion": "aea7cef",
+  "iapCheckedVersion": "f63b107",
   "license": null,
   "permissionRef": null,
   "sourceUrl": null,
@@ -62,8 +62,8 @@
   },
   "android": null,
   "saveInfo": {
-    "de": "Spielstand nur auf diesem Gerät (im Spiel gespeichert, nicht in TrueGames).",
-    "en": "Progress is stored on this device only (saved by the game, not by TrueGames)."
+    "de": "Spielstand nur auf diesem Gerät (im Spiel gespeichert, nicht in TrueGames). Du kannst ihn im Spiel als Datei sichern und laden.",
+    "en": "Progress is stored on this device only (saved by the game, not by TrueGames). You can back it up and load it as a file in the game."
   },
   "hasDemoOrLite": false,
   "truegamesProgress": true
