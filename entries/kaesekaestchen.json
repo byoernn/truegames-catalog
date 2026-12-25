@@ -20,7 +20,7 @@
   "offline": true,
   "inGameAds": false,
   "iapCheckedAt": "2026-12-25",
-  "iapCheckedVersion": "v0.13.4",
+  "iapCheckedVersion": "v0.14.0",
   "license": null,
   "permissionRef": null,
   "sourceUrl": null,
@@ -34,8 +34,8 @@
   },
   "android": null,
   "saveInfo": {
-    "de": "Lokale Partien nur auf diesem Gerät. Online-Partien bis 7 Tage nach dem Ende auf dem Spielserver. Anmeldung freiwillig, Konto im Spiel löschbar.",
-    "en": "Local games stay on this device. Online games are kept on the server until 7 days after they end. Sign-in is optional; delete your account in the game."
+    "de": "Auf diesem Gerät und als Datei. Mit freiwilliger Anmeldung auch im Konto (löschbar). Online-Partien bis 7 Tage nach dem Ende auf dem Server.",
+    "en": "On this device and as a file. With optional sign-in also in your account (deletable). Online games stay on the server until 7 days after they end."
   },
   "hasDemoOrLite": false,
   "truegamesProgress": true
