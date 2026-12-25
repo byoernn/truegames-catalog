@@ -4,8 +4,8 @@
   "type": "pwa",
   "title": { "de": "Polimetris", "en": "Polimetris" },
   "description": {
-    "de": "Fallblock-Puzzle mit Polyominos der Größe 4 bis 8: Drehe und setze Steine aus vier bis acht Quadraten, lösche Reihen mit Funken und Kombo-Bonus und steige durch fünf Stufen auf. Ein Pfadhinweis zeigt, wohin ein Stein passt, und vor dem Start wird jeder Stein auf dem gewählten Feld auf Spielbarkeit geprüft.",
-    "en": "Falling-block puzzle with polyominoes of size 4 to 8: rotate and drop pieces made of four to eight squares, clear lines with sparks and combo bonuses, and climb five tiers. A path hint shows where a piece fits, and before each game every piece is checked for playability on the chosen board."
+    "de": "Fallblock-Puzzle mit Polyominos der Größe 4 bis 8: Drehe und setze Steine aus vier bis acht Quadraten, auch gemischt aus vier und fünf, und steige durch fünf Stufen auf. Volle Reihen zerspringen passend zum gewählten Design: Glas, Holz oder klassische Blöcke. Ein Pfadhinweis zeigt, wohin ein Stein passt, und vor dem Start wird jeder Stein auf dem gewählten Feld auf Spielbarkeit geprüft.",
+    "en": "Falling-block puzzle with polyominoes of size 4 to 8: rotate and drop pieces made of four to eight squares, or a mix of four and five, and climb five tiers. Full lines shatter to match the design you choose: glass, wood or classic blocks. A path hint shows where a piece fits, and before each game every piece is checked for playability on the chosen board."
   },
   "tags": { "de": ["Puzzle", "Logik", "Mathematik"], "en": ["Puzzle", "Logic", "Maths"] },
   "categories": ["denken"],
@@ -19,8 +19,8 @@
   "orientation": "portrait",
   "offline": true,
   "inGameAds": false,
-  "iapCheckedAt": "2026-12-23",
-  "iapCheckedVersion": "9d9fc6c",
+  "iapCheckedAt": "2026-12-25",
+  "iapCheckedVersion": "f15d2c0",
   "license": null,
   "permissionRef": null,
   "sourceUrl": "https://github.com/byoernn/polimetris",
