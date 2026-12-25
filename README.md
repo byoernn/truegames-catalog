@@ -86,3 +86,7 @@ Mit `DEPLOY_TARGET=none` prüft die CI nur und veröffentlicht nichts.
 ## Dokumentation
 
 Übersicht und offene Punkte: [docs/README.md](docs/README.md). Architektur nach arc42: [docs/architektur.md](docs/architektur.md).
+
+## Lizenz
+
+© 2026 byoernn. Der Code und die eigenen Inhalte stehen unter der [GNU General Public License 3.0](LICENSE). Die Spiele im Katalog haben ihre eigenen Lizenzen.
