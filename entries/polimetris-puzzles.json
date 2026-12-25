@@ -1,0 +1,70 @@
+{
+  "id": "polimetris-puzzles",
+  "status": "active",
+  "type": "pwa",
+  "title": {
+    "de": "Polimetris Puzzles",
+    "en": "Polimetris Puzzles"
+  },
+  "description": {
+    "de": "Lege bunte Steine lückenlos in eine Form: Herz, Schiff, Schildkröte und viele mehr. Jeden Tag ein neues Rätsel, dazu vier Pakete von Leicht bis Meister und das Paket „Ein Stein zu viel“, zusammen 125 Rätsel. Jedes ist nachweislich lösbar, und Tipps helfen von jeder Stellung aus weiter. Mit Erfolgen, ohne Zeitdruck.",
+    "en": "Fit colourful pieces into a shape without gaps: a heart, a ship, a turtle and many more. A new puzzle every day, plus four packs from Easy to Master and the pack “One piece too many”, 125 puzzles in all. Every puzzle is proven to be solvable, and hints help from any position. With achievements, without time pressure."
+  },
+  "tags": {
+    "de": [
+      "Puzzle",
+      "Logik",
+      "Tagesrätsel"
+    ],
+    "en": [
+      "Puzzle",
+      "Logic",
+      "Daily puzzle"
+    ]
+  },
+  "categories": [
+    "denken"
+  ],
+  "developer": {
+    "name": "byoernn",
+    "url": "https://github.com/byoernn"
+  },
+  "isOwnTitle": true,
+  "icon": "assets/polimetris-puzzles/icon-512.webp",
+  "cover": "assets/polimetris-puzzles/cover.webp",
+  "screenshots": [
+    "assets/polimetris-puzzles/1.webp",
+    "assets/polimetris-puzzles/2.webp",
+    "assets/polimetris-puzzles/3.webp",
+    "assets/polimetris-puzzles/4.webp"
+  ],
+  "ageRating": {
+    "usk": 0
+  },
+  "durationMin": 5,
+  "orientation": "any",
+  "offline": true,
+  "inGameAds": false,
+  "iapCheckedAt": "2026-12-25",
+  "iapCheckedVersion": "aea7cef",
+  "license": null,
+  "permissionRef": null,
+  "sourceUrl": null,
+  "hostedBy": "self",
+  "featured": false,
+  "addedAt": "2026-12-25",
+  "web": {
+    "url": "https://polimetris-puzzles.byoernn.workers.dev/",
+    "allowedHosts": [
+      "polimetris-puzzles.byoernn.workers.dev"
+    ],
+    "storageProfile": "entry-polimetris-puzzles"
+  },
+  "android": null,
+  "saveInfo": {
+    "de": "Spielstand nur auf diesem Gerät (im Spiel gespeichert, nicht in TrueGames).",
+    "en": "Progress is stored on this device only (saved by the game, not by TrueGames)."
+  },
+  "hasDemoOrLite": false,
+  "truegamesProgress": true
+}
