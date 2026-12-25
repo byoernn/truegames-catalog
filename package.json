@@ -2,6 +2,7 @@
   "name": "truegames-catalog",
   "version": "1.0.0",
   "private": true,
+  "license": "GPL-3.0-only",
   "description": "Kuratierter, signierter Spielekatalog für die TrueGames-App",
   "type": "module",
   "engines": { "node": ">=22" },
