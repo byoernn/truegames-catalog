@@ -7,8 +7,8 @@
     "en": "Polimetris Puzzles"
   },
   "description": {
-    "de": "Lege bunte Steine lückenlos in eine Form: Herz, Schiff, Schildkröte und viele mehr. Jeden Tag ein neues Rätsel, dazu vier Pakete von Leicht bis Meister und das Paket „Ein Stein zu viel“, zusammen 125 Rätsel. Jedes ist nachweislich lösbar, und Tipps helfen von jeder Stellung aus weiter. Mit Erfolgen, ohne Zeitdruck.",
-    "en": "Fit colourful pieces into a shape without gaps: a heart, a ship, a turtle and many more. A new puzzle every day, plus four packs from Easy to Master and the pack “One piece too many”, 125 puzzles in all. Every puzzle is proven to be solvable, and hints help from any position. With achievements, without time pressure."
+    "de": "Lege bunte Steine lückenlos in eine Form: Herz, Schiff, Schildkröte und viele mehr. Jeden Tag ein neues Rätsel, dazu vier Pakete von Leicht bis Meister und das Paket „Ein Stein zu viel“, zusammen 125 Rätsel. Jedes ist nachweislich lösbar, und Tipps helfen von jeder Stellung aus weiter. Acht kurze Übungen erklären den Einstieg. Mit Erfolgen, ohne Zeitdruck.",
+    "en": "Fit colourful pieces into a shape without gaps: a heart, a ship, a turtle and many more. A new puzzle every day, plus four packs from Easy to Master and the pack “One piece too many”, 125 puzzles in all. Every puzzle is proven to be solvable, and hints help from any position. Eight short lessons show you how to play. With achievements, without time pressure."
   },
   "tags": {
     "de": [
@@ -36,7 +36,8 @@
     "assets/polimetris-puzzles/1.webp",
     "assets/polimetris-puzzles/2.webp",
     "assets/polimetris-puzzles/3.webp",
-    "assets/polimetris-puzzles/4.webp"
+    "assets/polimetris-puzzles/4.webp",
+    "assets/polimetris-puzzles/5.webp"
   ],
   "ageRating": {
     "usk": 0
@@ -46,7 +47,7 @@
   "offline": true,
   "inGameAds": false,
   "iapCheckedAt": "2026-12-25",
-  "iapCheckedVersion": "f63b107",
+  "iapCheckedVersion": "61eff33",
   "license": null,
   "permissionRef": null,
   "sourceUrl": null,
