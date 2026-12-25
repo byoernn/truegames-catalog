@@ -4,8 +4,8 @@
   "type": "pwa",
   "title": { "de": "Käsekästchen", "en": "Dots and Boxes" },
   "description": {
-    "de": "Das Spiel vom karierten Blatt: Zieht abwechselnd Striche zwischen Punkten. Wer ein Kästchen schließt, bekommt es und zieht noch einmal. Beliebig viele Personen an einem Gerät, gegen vier KI-Stufen bis zum Rechenmeister oder online per Einladungslink. Frei geformte Felder wie Herz, Stern oder Ring, Kuli-Farben und Karopapier-Optik. Läuft offline.",
-    "en": "The classic pen-and-paper game: take turns drawing lines between dots. Close a box to claim it and draw again. Any number of players on one device, against four AI levels, or online via an invite link. Freely shaped boards such as heart, star or ring, pen colours and squared-paper look. Works offline."
+    "de": "Das Spiel vom karierten Blatt: Zieht abwechselnd Striche zwischen Punkten. Wer ein Kästchen schließt, bekommt es und zieht noch einmal. Beliebig viele Personen an einem Gerät, gegen vier KI-Stufen bis zum Rechenmeister oder online per Einladungslink. Frei geformte Felder wie Herz, Stern oder Ring, Kuli-Farben und Karopapier-Optik. Dazu jeden Tag eine Aufgabe, für alle gleich. Läuft offline.",
+    "en": "The classic pen-and-paper game: take turns drawing lines between dots. Close a box to claim it and draw again. Any number of players on one device, against four AI levels, or online via an invite link. Freely shaped boards such as heart, star or ring, pen colours and squared-paper look. Plus a daily challenge, the same for everyone. Works offline."
   },
   "tags": { "de": ["Klassiker", "Strategie", "Mehrspieler", "KI"], "en": ["Classic", "Strategy", "Multiplayer", "AI"] },
   "categories": ["denken", "strategie"],
@@ -13,14 +13,14 @@
   "isOwnTitle": true,
   "icon": "assets/kaesekaestchen/icon-512.webp",
   "cover": "assets/kaesekaestchen/cover.webp",
-  "screenshots": ["assets/kaesekaestchen/1.webp", "assets/kaesekaestchen/2.webp", "assets/kaesekaestchen/3.webp"],
+  "screenshots": ["assets/kaesekaestchen/1.webp", "assets/kaesekaestchen/2.webp", "assets/kaesekaestchen/3.webp", "assets/kaesekaestchen/4.webp"],
   "ageRating": { "usk": 0 },
   "durationMin": 10,
   "orientation": "any",
   "offline": true,
   "inGameAds": false,
-  "iapCheckedAt": "2026-12-22",
-  "iapCheckedVersion": "v0.6.2",
+  "iapCheckedAt": "2026-12-25",
+  "iapCheckedVersion": "v0.13.1",
   "license": null,
   "permissionRef": null,
   "sourceUrl": null,
