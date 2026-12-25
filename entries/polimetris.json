@@ -4,8 +4,8 @@
   "type": "pwa",
   "title": { "de": "Polimetris", "en": "Polimetris" },
   "description": {
-    "de": "Fallblock-Puzzle mit Polyominos der Größe 4 bis 8: Drehe und setze Steine aus vier bis acht Quadraten, auch gemischt aus vier und fünf, und steige durch fünf Stufen auf. Volle Reihen zerspringen passend zum gewählten Design: Glas, Holz oder klassische Blöcke. Ein Pfadhinweis zeigt, wohin ein Stein passt, und vor dem Start wird jeder Stein auf dem gewählten Feld auf Spielbarkeit geprüft.",
-    "en": "Falling-block puzzle with polyominoes of size 4 to 8: rotate and drop pieces made of four to eight squares, or a mix of four and five, and climb five tiers. Full lines shatter to match the design you choose: glass, wood or classic blocks. A path hint shows where a piece fits, and before each game every piece is checked for playability on the chosen board."
+    "de": "Fallblock-Puzzle mit Polyominos der Größe 4 bis 8: Drehe und setze Steine aus vier bis acht Quadraten, auch gemischt aus vier und fünf, sammle Sterne und steige durch fünf Stufen auf. Jeden Tag wartet eine Tagespartie mit 50 Steinen, die für alle gleich sind. Volle Reihen zerspringen passend zum gewählten Design: Glas, Holz oder klassische Blöcke. Ein Pfadhinweis zeigt, wohin ein Stein passt, und vor dem Start wird jeder Stein auf dem gewählten Feld auf Spielbarkeit geprüft.",
+    "en": "Falling-block puzzle with polyominoes of size 4 to 8: rotate and drop pieces made of four to eight squares, or a mix of four and five, collect stars and climb five tiers. Every day brings a daily game with 50 pieces, the same for everyone. Full lines shatter to match the design you choose: glass, wood or classic blocks. A path hint shows where a piece fits, and before each game every piece is checked for playability on the chosen board."
   },
   "tags": { "de": ["Puzzle", "Logik", "Mathematik"], "en": ["Puzzle", "Logic", "Maths"] },
   "categories": ["denken"],
@@ -13,14 +13,14 @@
   "isOwnTitle": true,
   "icon": "assets/polimetris/icon-512.webp",
   "cover": "assets/polimetris/cover.webp",
-  "screenshots": ["assets/polimetris/1.webp", "assets/polimetris/2.webp", "assets/polimetris/3.webp"],
+  "screenshots": ["assets/polimetris/1.webp", "assets/polimetris/2.webp", "assets/polimetris/3.webp", "assets/polimetris/4.webp", "assets/polimetris/5.webp"],
   "ageRating": { "usk": 0 },
   "durationMin": 10,
   "orientation": "portrait",
   "offline": true,
   "inGameAds": false,
   "iapCheckedAt": "2026-12-25",
-  "iapCheckedVersion": "f15d2c0",
+  "iapCheckedVersion": "49a400c",
   "license": null,
   "permissionRef": null,
   "sourceUrl": "https://github.com/byoernn/polimetris",
