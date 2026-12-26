@@ -20,7 +20,7 @@
   "offline": true,
   "inGameAds": false,
   "iapCheckedAt": "2026-12-26",
-  "iapCheckedVersion": "97fb250",
+  "iapCheckedVersion": "c0aa1e6",
   "license": null,
   "permissionRef": null,
   "sourceUrl": "https://github.com/byoernn/polimetris",
@@ -34,8 +34,8 @@
   },
   "android": null,
   "saveInfo": {
-    "de": "Spielstand nur auf diesem Gerät (im Spiel gespeichert, nicht in TrueGames).",
-    "en": "Progress is stored on this device only (saved by the game, not by TrueGames)."
+    "de": "Spielstand nur auf diesem Gerät (im Spiel gespeichert, nicht in TrueGames). Du kannst ihn im Spiel als Datei sichern und laden.",
+    "en": "Progress is stored on this device only (saved by the game, not by TrueGames). You can save it to a file and load it in the game."
   },
   "hasDemoOrLite": false,
   "truegamesProgress": true
