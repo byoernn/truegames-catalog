@@ -7,8 +7,8 @@
     "en": "Gezeiten"
   },
   "description": {
-    "de": "Inselstrategie bei Ebbe und Flut für zwei an einem Gerät. Bei Ebbe liegt der Sand frei, bei Flut trägt nur das Boot. Bergt Kisten, bringt sie zum Leuchtturm und baut Stege und Deiche, bevor das Wasser steigt. Zwei Reviere: Im Watt liefert das Boot, am Riff geht es auch zu Fuß. Der Pegel der nächsten Runden ist sichtbar, Zufall gibt es nicht. 18 Runden, quer oder hochkant, mit Touch oder Tastatur. Läuft offline.",
-    "en": "Island strategy with ebb and flood for two players on one device. At low tide the sand lies bare, at high tide only the boat will carry you. Salvage crates, bring them to the lighthouse and build jetties and dikes before the water rises. Two maps: on the mudflats the boat delivers, at the reef you can also go on foot. You can see the next water levels, and nothing is left to chance. 18 rounds, landscape or portrait, touch or keyboard. Works offline."
+    "de": "Inselstrategie bei Ebbe und Flut für zwei an einem Gerät. Bei Ebbe liegt der Sand frei, bei Flut trägt nur das Boot. Bergt Kisten, bringt sie zum Leuchtturm und baut Stege, Deiche und Schleusen, bevor das Wasser steigt. Drei Reviere: Im Watt liefert das Boot, am Riff geht es auch zu Fuß, im Fjord fährt das Boot durch Schleusen oder bei Flut durch die Passage. Der Pegel der nächsten Runden ist sichtbar, Zufall gibt es nicht. 18 Runden, quer oder hochkant, mit Touch oder Tastatur. Läuft offline.",
+    "en": "Island strategy with ebb and flood for two players on one device. At low tide the sand lies bare, at high tide only the boat will carry you. Salvage crates, bring them to the lighthouse and build jetties, dikes and locks before the water rises. Three maps: on the mudflats the boat delivers, at the reef you can also go on foot, in the fjord boats pass through locks or, at high tide, the passage. You can see the next water levels, and nothing is left to chance. 18 rounds, landscape or portrait, touch or keyboard. Works offline."
   },
   "tags": {
     "de": [
@@ -39,7 +39,8 @@
     "assets/gezeiten/4.webp",
     "assets/gezeiten/5.webp",
     "assets/gezeiten/6.webp",
-    "assets/gezeiten/7.webp"
+    "assets/gezeiten/7.webp",
+    "assets/gezeiten/8.webp"
   ],
   "ageRating": {
     "usk": 0
@@ -48,8 +49,8 @@
   "orientation": "any",
   "offline": true,
   "inGameAds": false,
-  "iapCheckedAt": "2026-12-28",
-  "iapCheckedVersion": "v0.4.2",
+  "iapCheckedAt": "2026-12-29",
+  "iapCheckedVersion": "v0.5.0",
   "license": null,
   "permissionRef": null,
   "sourceUrl": null,
