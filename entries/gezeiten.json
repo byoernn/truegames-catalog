@@ -1,0 +1,73 @@
+{
+  "id": "gezeiten",
+  "status": "active",
+  "type": "pwa",
+  "title": {
+    "de": "Gezeiten",
+    "en": "Gezeiten"
+  },
+  "description": {
+    "de": "Inselstrategie bei Ebbe und Flut für zwei an einem Gerät. Bei Ebbe liegt der Sand frei, bei Flut trägt nur das Boot. Bergt Kisten, bringt sie zum Leuchtturm und baut Stege und Deiche, bevor das Wasser steigt. Zwei Reviere: Im Watt liefert das Boot, am Riff geht es auch zu Fuß. Der Pegel der nächsten Runden ist sichtbar, Zufall gibt es nicht. 18 Runden, quer oder hochkant, mit Touch oder Tastatur. Läuft offline.",
+    "en": "Island strategy with ebb and flood for two players on one device. At low tide the sand lies bare, at high tide only the boat will carry you. Salvage crates, bring them to the lighthouse and build jetties and dikes before the water rises. Two maps: on the mudflats the boat delivers, at the reef you can also go on foot. You can see the next water levels, and nothing is left to chance. 18 rounds, landscape or portrait, touch or keyboard. Works offline."
+  },
+  "tags": {
+    "de": [
+      "Strategie",
+      "Zu zweit",
+      "Ohne Zufall"
+    ],
+    "en": [
+      "Strategy",
+      "Two players",
+      "No luck"
+    ]
+  },
+  "categories": [
+    "strategie"
+  ],
+  "developer": {
+    "name": "byoernn",
+    "url": "https://github.com/byoernn"
+  },
+  "isOwnTitle": true,
+  "icon": "assets/gezeiten/icon-512.webp",
+  "cover": "assets/gezeiten/cover.webp",
+  "screenshots": [
+    "assets/gezeiten/1.webp",
+    "assets/gezeiten/2.webp",
+    "assets/gezeiten/3.webp",
+    "assets/gezeiten/4.webp",
+    "assets/gezeiten/5.webp",
+    "assets/gezeiten/6.webp",
+    "assets/gezeiten/7.webp"
+  ],
+  "ageRating": {
+    "usk": 0
+  },
+  "durationMin": 20,
+  "orientation": "any",
+  "offline": true,
+  "inGameAds": false,
+  "iapCheckedAt": "2026-12-28",
+  "iapCheckedVersion": "v0.4.2",
+  "license": null,
+  "permissionRef": null,
+  "sourceUrl": null,
+  "hostedBy": "self",
+  "featured": false,
+  "addedAt": "2026-12-28",
+  "web": {
+    "url": "https://gezeiten.byoernn.workers.dev/",
+    "allowedHosts": [
+      "gezeiten.byoernn.workers.dev"
+    ],
+    "storageProfile": "entry-gezeiten"
+  },
+  "android": null,
+  "saveInfo": {
+    "de": "Nur auf diesem Gerät und auf Wunsch als Datei. Kein Upload.",
+    "en": "On this device only, and as a file if you like. No upload."
+  },
+  "hasDemoOrLite": false,
+  "truegamesProgress": true
+}
