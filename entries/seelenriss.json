@@ -7,8 +7,8 @@
     "en": "Seelenriss"
   },
   "description": {
-    "de": "Action-Rollenspiel in Pixelgrafik, schräg von oben, im Querformat. Erkunde Hollerfurt und das Umland, steig in Risse voller Seelenwesen, erschöpfe sie und banne ihre Essenz in Kristalle. Jeder Kristall gibt dir eine Fähigkeit aus Körperform, Element und Eigenschaften. Vier Klassen, Gilden-, Wald- und Moorriss mit Bossen, eine Geschichte in drei Kapiteln mit Finale. Danach warten der Tiefe Grund und der Tagesriss. Normal oder Hardcore: Wem der Riss die Seele herausreißt, der kann für immer sterben.",
-    "en": "Pixel-art action RPG from a three-quarter view, in landscape. Explore Hollerfurt and its surroundings, descend into rifts full of soul creatures, exhaust them and bind their essence into crystals. Each crystal grants an ability built from body shape, element and traits. Four classes, guild, forest and bog rifts with bosses, a story in three chapters with a finale. Afterwards the Deep Ground and the daily rift await. Normal or hardcore: if the rift tears out your soul, you can die for good."
+    "de": "Action-Rollenspiel in Pixelgrafik, schräg von oben, im Querformat. Erkunde Hollerfurt, steig in Risse voller Seelenwesen, erschöpfe sie und banne ihre Essenz in Kristalle. Jeder Kristall gibt dir eine Fähigkeit. Seelenkraft ist dein Vorrat für alles: Fähigkeiten, Heilen und Bannen. Geht sie zur Neige, kann eine Niederlage dein Ende sein. Vier Klassen, Gilden-, Wald- und Moorriss mit Bossen, eine Geschichte in drei Kapiteln mit Finale. Danach warten der Tiefe Grund und der Tagesriss. Normal oder Hardcore.",
+    "en": "Pixel-art action RPG from a three-quarter view, in landscape. Explore Hollerfurt, descend into rifts full of soul creatures, exhaust them and bind their essence into crystals. Each crystal grants an ability. Soul power is your supply for everything: abilities, healing and binding. When it runs low, a defeat can be your end. Four classes, guild, forest and bog rifts with bosses, a story in three chapters with a finale. Afterwards the Deep Ground and the daily rift await. Normal or hardcore."
   },
   "tags": {
     "de": [
@@ -48,7 +48,7 @@
   "offline": true,
   "inGameAds": false,
   "iapCheckedAt": "2026-12-28",
-  "iapCheckedVersion": "84b9f55",
+  "iapCheckedVersion": "v0.8.0",
   "license": null,
   "permissionRef": null,
   "sourceUrl": "https://github.com/byoernn/seelenriss",
