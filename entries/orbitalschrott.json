@@ -1,0 +1,76 @@
+{
+  "id": "orbitalschrott",
+  "status": "active",
+  "type": "pwa",
+  "title": {
+    "de": "Orbitalschrott (Beta)",
+    "en": "Orbitalschrott (Beta)"
+  },
+  "description": {
+    "de": "Beta: spielbar, wächst noch. Dein Schlepper fängt Weltraumschrott mit einem Magnetring. Halte „Auswurf“ und lass im richtigen Moment los: Das Teil fliegt geradeaus und trifft den Felsen. Zehn Wellen in Erdorbit, Schrottgürtel und Saturnringen, mit gepanzerten Felsen, schweren Teilen und zwei gegenläufigen Ringen. Bis zu drei Sterne je Welle. Den Spielstand kannst du als Datei sichern. Quer oder hochkant, mit Touch oder Tastatur. Läuft offline. Geplant: weitere Wellen.",
+    "en": "Beta: playable and still growing. Your tug catches space junk with a magnetic ring. Hold “Eject” and let go at the right moment: the part flies straight and hits the rock. Ten waves in Earth orbit, the scrap belt and Saturn’s rings, with armoured rocks, heavy parts and two rings spinning in opposite directions. Up to three stars per wave. You can save your progress as a file. Landscape or portrait, touch or keyboard. Works offline. Planned: more waves."
+  },
+  "tags": {
+    "de": [
+      "Beta",
+      "Physik",
+      "Weltraum",
+      "Comic"
+    ],
+    "en": [
+      "Beta",
+      "Physics",
+      "Space",
+      "Comic"
+    ]
+  },
+  "categories": [
+    "arcade"
+  ],
+  "developer": {
+    "name": "byoernn",
+    "url": "https://github.com/byoernn"
+  },
+  "isOwnTitle": true,
+  "icon": "assets/orbitalschrott/icon-512.webp",
+  "cover": "assets/orbitalschrott/cover.webp",
+  "screenshots": [
+    "assets/orbitalschrott/1.webp",
+    "assets/orbitalschrott/2.webp",
+    "assets/orbitalschrott/3.webp",
+    "assets/orbitalschrott/4.webp",
+    "assets/orbitalschrott/5.webp",
+    "assets/orbitalschrott/6.webp",
+    "assets/orbitalschrott/7.webp",
+    "assets/orbitalschrott/8.webp"
+  ],
+  "ageRating": {
+    "usk": 0
+  },
+  "durationMin": 5,
+  "orientation": "any",
+  "offline": true,
+  "inGameAds": false,
+  "iapCheckedAt": "2026-12-30",
+  "iapCheckedVersion": "v0.12.0",
+  "license": null,
+  "permissionRef": null,
+  "sourceUrl": null,
+  "hostedBy": "self",
+  "featured": false,
+  "addedAt": "2026-12-30",
+  "web": {
+    "url": "https://orbitalschrott.byoernn.workers.dev/",
+    "allowedHosts": [
+      "orbitalschrott.byoernn.workers.dev"
+    ],
+    "storageProfile": "entry-orbitalschrott"
+  },
+  "android": null,
+  "saveInfo": {
+    "de": "Nur auf diesem Gerät und auf Wunsch als Datei. Kein Upload.",
+    "en": "On this device only, and as a file if you like. No upload."
+  },
+  "hasDemoOrLite": false,
+  "truegamesProgress": true
+}

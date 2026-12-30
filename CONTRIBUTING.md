@@ -32,6 +32,21 @@ Jeder Eintrag muss alle Punkte erfüllen. Der PR enthält die abgehakte Liste (V
 - [ ] Keine fremden Marken in Titel, Icon oder Screenshots.
 - [ ] Keine HTML5-Portale mit eigenem Ad-SDK.
 
+## Beta
+
+Eine Beta ist ein eigenes Spiel, das schon Spaß macht, aber noch wächst. Alle anderen Regeln gelten
+unverändert: ohne Käufe, ohne Werbung, ohne Tracking, nichts gegen Geld gesperrt.
+
+- [ ] Nur eigene Titel (`isOwnTitle: true`).
+- [ ] Das Spiel läuft stabil. Der vorhandene Teil hat einen Anfang und ein Ende und lässt sich durchspielen.
+- [ ] Der Titel endet in beiden Sprachen auf „ (Beta)“. Die App zeigt Tags nur in der Suche, den Titel überall.
+- [ ] `Beta` ist der erste Tag, auf Deutsch und Englisch.
+- [ ] Die Beschreibung beginnt mit „Beta:“ und nennt, was noch kommt.
+- [ ] `saveInfo` sagt es, wenn sich der Spielstand noch nicht als Datei sichern lässt.
+- [ ] `hasDemoOrLite: false` bleibt. Eine Beta ist keine Demo: Es gibt keine bezahlte Vollversion.
+
+Mit der fertigen Version entfallen Zusatz, Tag und Satz. Die `id` bleibt, damit Fortschritt und Bibliothek erhalten bleiben.
+
 ## Prüfung dokumentieren
 
 - `iapCheckedAt` = Datum des Durchspielens, `iapCheckedVersion` = Version oder Commit des Spiels.

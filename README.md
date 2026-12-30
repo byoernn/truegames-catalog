@@ -7,7 +7,7 @@ geprüftes, vollständiges Spiel. Die CI prüft jeden Eintrag gegen Schema und K
 setzt daraus `catalog.v1.json` zusammen, signiert die Datei mit Ed25519 und veröffentlicht sie.
 Die App akzeptiert nur Kataloge mit gültiger Signatur und höherer Version.
 
-Status: im Betrieb, 5 Spiele, veröffentlicht unter `https://byoernn.github.io/truegames-catalog/`.
+Status: im Betrieb, 13 Spiele, davon 3 als Beta, veröffentlicht unter `https://byoernn.github.io/truegames-catalog/`.
 
 ## Aufbau
 
