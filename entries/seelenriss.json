@@ -31,14 +31,14 @@
   },
   "isOwnTitle": true,
   "icon": "assets/seelenriss/icon-512.webp",
-  "cover": "assets/seelenriss/cover.webp",
+  "cover": "assets/seelenriss/cover-2.webp",
   "screenshots": [
-    "assets/seelenriss/1.webp",
-    "assets/seelenriss/2.webp",
-    "assets/seelenriss/3.webp",
-    "assets/seelenriss/4.webp",
-    "assets/seelenriss/5.webp",
-    "assets/seelenriss/6.webp"
+    "assets/seelenriss/1-2.webp",
+    "assets/seelenriss/2-2.webp",
+    "assets/seelenriss/3-2.webp",
+    "assets/seelenriss/4-2.webp",
+    "assets/seelenriss/5-2.webp",
+    "assets/seelenriss/6-2.webp"
   ],
   "ageRating": {
     "usk": 12
