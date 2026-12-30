@@ -35,14 +35,14 @@
   "icon": "assets/orbitalschrott/icon-512.webp",
   "cover": "assets/orbitalschrott/cover.webp",
   "screenshots": [
-    "assets/orbitalschrott/1.webp",
-    "assets/orbitalschrott/2.webp",
-    "assets/orbitalschrott/3.webp",
-    "assets/orbitalschrott/4.webp",
-    "assets/orbitalschrott/5.webp",
-    "assets/orbitalschrott/6.webp",
-    "assets/orbitalschrott/7.webp",
-    "assets/orbitalschrott/8.webp"
+    "assets/orbitalschrott/1-2.webp",
+    "assets/orbitalschrott/2-2.webp",
+    "assets/orbitalschrott/3-2.webp",
+    "assets/orbitalschrott/4-2.webp",
+    "assets/orbitalschrott/5-2.webp",
+    "assets/orbitalschrott/6-2.webp",
+    "assets/orbitalschrott/7-2.webp",
+    "assets/orbitalschrott/8-2.webp"
   ],
   "ageRating": {
     "usk": 0
