@@ -36,14 +36,14 @@
   "icon": "assets/lichtfaenger/icon-512.webp",
   "cover": "assets/lichtfaenger/cover.webp",
   "screenshots": [
-    "assets/lichtfaenger/1.webp",
-    "assets/lichtfaenger/2.webp",
-    "assets/lichtfaenger/3.webp",
-    "assets/lichtfaenger/4.webp",
-    "assets/lichtfaenger/5.webp",
-    "assets/lichtfaenger/6.webp",
-    "assets/lichtfaenger/7.webp",
-    "assets/lichtfaenger/8.webp"
+    "assets/lichtfaenger/1-2.webp",
+    "assets/lichtfaenger/2-2.webp",
+    "assets/lichtfaenger/3-2.webp",
+    "assets/lichtfaenger/4-2.webp",
+    "assets/lichtfaenger/5-2.webp",
+    "assets/lichtfaenger/6-2.webp",
+    "assets/lichtfaenger/7-2.webp",
+    "assets/lichtfaenger/8-2.webp"
   ],
   "ageRating": {
     "usk": 0

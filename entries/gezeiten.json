@@ -31,15 +31,15 @@
   },
   "isOwnTitle": true,
   "icon": "assets/gezeiten/icon-512.webp",
-  "cover": "assets/gezeiten/cover.webp",
+  "cover": "assets/gezeiten/cover-2.webp",
   "screenshots": [
     "assets/gezeiten/1.webp",
     "assets/gezeiten/2.webp",
-    "assets/gezeiten/3.webp",
+    "assets/gezeiten/3-2.webp",
     "assets/gezeiten/4.webp",
     "assets/gezeiten/5.webp",
-    "assets/gezeiten/6.webp",
-    "assets/gezeiten/7.webp",
+    "assets/gezeiten/6-2.webp",
+    "assets/gezeiten/7-2.webp",
     "assets/gezeiten/8.webp"
   ],
   "ageRating": {
