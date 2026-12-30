@@ -7,8 +7,8 @@
     "en": "Lichtfänger (Beta)"
   },
   "description": {
-    "de": "Beta: spielbar, wächst noch. Du trägst wenige Lichter durch einen dunklen Wald. Gib einer Knospe Licht, dann wächst ein Blatt über den Abgrund. Hol das Licht zurück und spring, bevor das Blatt vergeht. Fünf Level und dazu Räume in Samenwald, Flüstermoor und Wurzelhallen, mit Lichtbaum, Trugbildern und Aufwind. Ein Sturz kostet nur den letzten Sprung. Den Spielstand kannst du als Datei sichern. Quer oder hochkant, mit Touch oder Tastatur. Läuft offline. Geplant: weitere Level. Level können sich noch ändern.",
-    "en": "Beta: playable and still growing. You carry a few lights through a dark forest. Give light to a bud and a leaf grows across the gap. Take the light back and jump before the leaf fades. Five levels plus rooms in Seed Forest, Whisper Moor and Root Halls, with a tree of light, mirages and updraughts. A fall costs only your last jump. You can save your progress as a file. Landscape or portrait, touch or keyboard. Works offline. Planned: more levels. Levels may still change."
+    "de": "Beta: spielbar, wächst noch. Du trägst wenige Lichter durch einen dunklen Wald. Gib einer Knospe Licht, dann wächst ein Blatt über den Abgrund. Hol das Licht zurück und spring, bevor das Blatt vergeht. Sechs Level und dazu Räume in Samenwald, Flüstermoor und Wurzelhallen, mit Lichtbaum, Trugbildern und Aufwind. Ein Sturz kostet nur den letzten Sprung. Den Spielstand kannst du als Datei sichern. Quer oder hochkant, mit Touch oder Tastatur. Läuft offline. Geplant: weitere Level. Level können sich noch ändern.",
+    "en": "Beta: playable and still growing. You carry a few lights through a dark forest. Give light to a bud and a leaf grows across the gap. Take the light back and jump before the leaf fades. Six levels plus rooms in Seed Forest, Whisper Moor and Root Halls, with a tree of light, mirages and updraughts. A fall costs only your last jump. You can save your progress as a file. Landscape or portrait, touch or keyboard. Works offline. Planned: more levels. Levels may still change."
   },
   "tags": {
     "de": [
@@ -53,7 +53,7 @@
   "offline": true,
   "inGameAds": false,
   "iapCheckedAt": "2026-12-30",
-  "iapCheckedVersion": "v0.13.0",
+  "iapCheckedVersion": "v0.14.0",
   "license": null,
   "permissionRef": null,
   "sourceUrl": null,
