@@ -7,8 +7,8 @@
     "en": "Orbitalschrott (Beta)"
   },
   "description": {
-    "de": "Beta: spielbar, wächst noch. Dein Schlepper fängt Weltraumschrott mit einem Magnetring. Halte „Auswurf“ und lass im richtigen Moment los: Das Teil fliegt geradeaus und trifft den Felsen. Zehn Wellen in Erdorbit, Schrottgürtel und Saturnringen, mit gepanzerten Felsen, schweren Teilen und zwei gegenläufigen Ringen. Bis zu drei Sterne je Welle. Den Spielstand kannst du als Datei sichern. Quer oder hochkant, mit Touch oder Tastatur. Läuft offline. Geplant: weitere Wellen.",
-    "en": "Beta: playable and still growing. Your tug catches space junk with a magnetic ring. Hold “Eject” and let go at the right moment: the part flies straight and hits the rock. Ten waves in Earth orbit, the scrap belt and Saturn’s rings, with armoured rocks, heavy parts and two rings spinning in opposite directions. Up to three stars per wave. You can save your progress as a file. Landscape or portrait, touch or keyboard. Works offline. Planned: more waves."
+    "de": "Beta: spielbar, wächst noch. Dein Schlepper fängt Weltraumschrott mit einem Magnetring. Halte „Auswurf“ und lass im richtigen Moment los: Das Teil fliegt geradeaus und trifft den Felsen. Zwölf Wellen in Erdorbit, Schrottgürtel und Saturnringen, mit gepanzerten Felsen, zwei gegenläufigen Ringen und Felsen in Paaren. Bis zu drei Sterne je Welle. Den Spielstand kannst du als Datei sichern. Quer oder hochkant, mit Touch oder Tastatur. Läuft offline. Geplant: weitere Wellen.",
+    "en": "Beta: playable and still growing. Your tug catches space junk with a magnetic ring. Hold “Eject” and let go at the right moment: the part flies straight and hits the rock. Twelve waves in Earth orbit, the scrap belt and Saturn’s rings, with armoured rocks, two rings spinning in opposite directions and rocks in pairs. Up to three stars per wave. You can save your progress as a file. Landscape or portrait, touch or keyboard. Works offline. Planned: more waves."
   },
   "tags": {
     "de": [
@@ -52,7 +52,7 @@
   "offline": true,
   "inGameAds": false,
   "iapCheckedAt": "2026-12-30",
-  "iapCheckedVersion": "v0.12.0",
+  "iapCheckedVersion": "v0.13.0",
   "license": null,
   "permissionRef": null,
   "sourceUrl": null,
