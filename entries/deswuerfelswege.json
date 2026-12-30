@@ -12,7 +12,7 @@
   "developer": { "name": "byoernn", "url": "https://github.com/byoernn" },
   "isOwnTitle": true,
   "icon": "assets/deswuerfelswege/icon-512.webp",
-  "cover": "assets/deswuerfelswege/cover.webp",
+  "cover": "assets/deswuerfelswege/cover-2.webp",
   "screenshots": ["assets/deswuerfelswege/1.webp", "assets/deswuerfelswege/2.webp", "assets/deswuerfelswege/3.webp", "assets/deswuerfelswege/4.webp"],
   "ageRating": { "usk": 6 },
   "durationMin": 15,
