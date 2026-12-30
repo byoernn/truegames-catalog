@@ -7,8 +7,8 @@
     "en": "Orbitalschrott (Beta)"
   },
   "description": {
-    "de": "Beta: spielbar, wächst noch. Dein Schlepper fängt Weltraumschrott mit einem Magnetring. Halte „Auswurf“ und lass im richtigen Moment los: Das Teil fliegt geradeaus und trifft den Felsen. Sechzehn Wellen: Erdorbit, Schrottgürtel, Saturnringe und zum Schluss der Schredder, mit gepanzerten Felsen, zwei gegenläufigen Ringen und Felsen in Paaren. Bis zu drei Sterne je Welle. Danach öffnet der Endlosmodus mit immer neuen Wellen und Verbesserungen. Den Spielstand kannst du als Datei sichern. Quer oder hochkant, mit Touch oder Tastatur. Läuft offline. Geplant: weitere Wellen.",
-    "en": "Beta: playable and still growing. Your tug catches space junk with a magnetic ring. Hold “Eject” and let go at the right moment: the part flies straight and hits the rock. Sixteen waves: Earth orbit, the scrap belt, Saturn’s rings and finally the shredder, with armoured rocks, two rings spinning in opposite directions and rocks in pairs. Up to three stars per wave. Then endless mode opens, with ever new waves and upgrades. You can save your progress as a file. Landscape or portrait, touch or keyboard. Works offline. Planned: more waves."
+    "de": "Beta: spielbar, wächst noch. Dein Schlepper fängt Weltraumschrott mit einem Magnetring. Halte „Auswurf“ und lass im richtigen Moment los: Das Teil fliegt geradeaus und trifft den Felsen. Zwanzig Wellen: Erdorbit, Schrottgürtel, Saturnringe, der Schredder und ein Magnetar, der deinen Ring umpolt, mit gepanzerten Felsen, zwei gegenläufigen Ringen und Felsen in Paaren. Bis zu drei Sterne je Welle. Danach öffnet der Endlosmodus mit immer neuen Wellen und Verbesserungen. Den Spielstand kannst du als Datei sichern. Quer oder hochkant, mit Touch oder Tastatur. Läuft offline. Geplant: weitere Wellen.",
+    "en": "Beta: playable and still growing. Your tug catches space junk with a magnetic ring. Hold “Eject” and let go at the right moment: the part flies straight and hits the rock. Twenty waves: Earth orbit, the scrap belt, Saturn’s rings, the shredder and a magnetar that reverses your ring, with armoured rocks, two rings spinning in opposite directions and rocks in pairs. Up to three stars per wave. Then endless mode opens, with ever new waves and upgrades. You can save your progress as a file. Landscape or portrait, touch or keyboard. Works offline. Planned: more waves."
   },
   "tags": {
     "de": [
@@ -37,12 +37,12 @@
   "screenshots": [
     "assets/orbitalschrott/1-2.webp",
     "assets/orbitalschrott/2-2.webp",
-    "assets/orbitalschrott/3-2.webp",
+    "assets/orbitalschrott/3-3.webp",
     "assets/orbitalschrott/4-2.webp",
     "assets/orbitalschrott/5-3.webp",
     "assets/orbitalschrott/6-2.webp",
     "assets/orbitalschrott/7-3.webp",
-    "assets/orbitalschrott/8-3.webp"
+    "assets/orbitalschrott/8-4.webp"
   ],
   "ageRating": {
     "usk": 0
@@ -52,7 +52,7 @@
   "offline": true,
   "inGameAds": false,
   "iapCheckedAt": "2026-12-30",
-  "iapCheckedVersion": "v0.17.0",
+  "iapCheckedVersion": "v0.18.0",
   "license": null,
   "permissionRef": null,
   "sourceUrl": null,
