@@ -7,8 +7,8 @@
     "en": "Wildwuchs (Beta)"
   },
   "description": {
-    "de": "Beta: spielbar, wächst noch. Ein Naturpuzzle auf Sechseckfeldern. Auf der Wiese pflanzt du Apfelbaum und Blumen, bis im Schatten am Bach ein Pilz wächst. Danach öffnet das Moor: siebzehn Karten mit je sechs Runden. Schilf wächst, Winde rankt daran hoch, Biber fluten Felder, Seerosen blühen, Rohrsänger nisten, und Libellen bringen Punkte. Bis zu drei Sterne je Karte. Eine Vorschau zeigt die Folgen vor jedem Zug. Den Spielstand kannst du als Datei sichern. Quer oder hochkant, mit Touch oder Tastatur. Läuft offline. Geplant: weitere Moor-Karten.",
-    "en": "Beta: playable and still growing. A nature puzzle on hexagonal tiles. In the meadow you plant an apple tree and flowers until a mushroom grows in the shade by the stream. Then the moor opens: seventeen maps with six rounds each. Reeds spread, bindweed climbs them, beavers flood tiles, water lilies bloom, reed warblers nest, and dragonflies bring points. Up to three stars per map. A preview shows the effects before every move. You can save your progress as a file. Landscape or portrait, touch or keyboard. Works offline. Planned: more moor maps."
+    "de": "Beta: spielbar, wächst noch. Ein Naturpuzzle auf Sechseckfeldern. Auf der Wiese pflanzt du Apfelbaum und Blumen, bis im Schatten ein Pilz wächst. Danach öffnet das Moor: siebzehn Karten mit je sechs Runden. Schilf wächst, Winde rankt daran hoch, Biber fluten Felder, Seerosen blühen, Rohrsänger nisten, und Libellen bringen Punkte. Neu unter Wasser: drei Karten mit Koralle, Putzerfisch und wechselnder Strömung. Bis zu drei Sterne je Karte. Eine Vorschau zeigt die Folgen vor jedem Zug. Spielstand als Datei. Quer oder hochkant, mit Touch oder Tastatur. Läuft offline. Geplant: weitere Karten.",
+    "en": "Beta: playable and still growing. A nature puzzle on hexagonal tiles. In the meadow you plant an apple tree and flowers until a mushroom grows in the shade. Then the moor opens: seventeen maps with six rounds each. Reeds spread, bindweed climbs them, beavers flood tiles, water lilies bloom, reed warblers nest, and dragonflies bring points. New underwater: three maps with coral, a cleaner fish and a changing current. Up to three stars per map. A preview shows the effects of every move. Save your progress as a file. Landscape or portrait, touch or keyboard. Works offline. Planned: more maps."
   },
   "tags": {
     "de": [
@@ -38,12 +38,12 @@
   "screenshots": [
     "assets/wildwuchs/1.webp",
     "assets/wildwuchs/2.webp",
-    "assets/wildwuchs/3.webp",
+    "assets/wildwuchs/3-2.webp",
     "assets/wildwuchs/4-2.webp",
     "assets/wildwuchs/5.webp",
     "assets/wildwuchs/6-2.webp",
     "assets/wildwuchs/7-3.webp",
-    "assets/wildwuchs/8-2.webp"
+    "assets/wildwuchs/8-3.webp"
   ],
   "ageRating": {
     "usk": 0
@@ -53,7 +53,7 @@
   "offline": true,
   "inGameAds": false,
   "iapCheckedAt": "2026-12-31",
-  "iapCheckedVersion": "v0.11.1",
+  "iapCheckedVersion": "v0.12.0",
   "license": null,
   "permissionRef": null,
   "sourceUrl": null,
