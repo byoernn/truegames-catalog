@@ -7,8 +7,8 @@
     "en": "Clocksmith (Beta)"
   },
   "description": {
-    "de": "Beta: spielbar, wächst noch. Lerne Uhrmacherei in 3D. In 48 Aufträgen setzt du Zahnräder, Federn, Pendel und Unruh ein, vom ersten Zahnrad bis zur Turmuhr. Eine Lernansicht zeigt jedes Teil in eigener Farbe. Im Konstruktionssaal baust du eigene Werke: Laufroboter, Gezeitenrechner, Zählwerke, einen marschierenden Zinnsoldaten oder einen Hund aus Zahnrädern. Ein Rechner findet passende Zahnräder für jedes Verhältnis bis 1000 zu 1, genau oder als beste Näherung. Dazu gibt es Vorlagen und 40 Prüfaufträge. Quer oder hochkant, mit Touch. Läuft offline. Geplant: eine fachliche Prüfung.",
-    "en": "Beta: playable and still growing. Learn watchmaking in 3D. In 48 tasks you fit gears, springs, pendulums and balance wheels, from your first gear to a tower clock. A learning view gives every part its own colour. In the construction hall you build your own works: a walking robot, a tide calculator, counters, a marching tin soldier or a dog made of gears. A calculator finds gears for any ratio up to 1000 to 1, exact or as the closest match. Templates and 40 exams are included. Landscape or portrait, with touch. Works offline. Planned: a review by a watchmaker."
+    "de": "Beta: spielbar, wächst noch. Lerne Uhrmacherei in 3D. In 48 Aufträgen setzt du Zahnräder, Federn, Pendel und Unruh ein, vom ersten Zahnrad bis zur Turmuhr. Eine Lernansicht zeigt jedes Teil in eigener Farbe. Im Konstruktionssaal baust du eigene Werke: Laufroboter, Gezeitenrechner, Zählwerke, einen marschierenden Zinnsoldaten oder einen Hund aus Zahnrädern. Ein Rechner findet passende Zahnräder für jedes Verhältnis bis 1000 zu 1, genau oder als beste Näherung. Dazu gibt es Vorlagen und 40 Prüfaufträge. Quer oder hochkant, mit Touch, offline. Die Lerninhalte sind anhand von Fachquellen geprüft.",
+    "en": "Beta: playable and still growing. Learn watchmaking in 3D. In 48 tasks you fit gears, springs, pendulums and balance wheels, from your first gear to a tower clock. A learning view gives every part its own colour. In the construction hall you build your own works: a walking robot, a tide calculator, counters, a marching tin soldier or a dog made of gears. A calculator finds gears for any ratio up to 1000 to 1, exact or as the closest match. Templates and 40 exams are included. Landscape or portrait, with touch. Works offline. The lessons were checked against specialist sources."
   },
   "tags": {
     "de": [
@@ -55,7 +55,7 @@
   "offline": true,
   "inGameAds": false,
   "iapCheckedAt": "2026-12-31",
-  "iapCheckedVersion": "v0.13.0",
+  "iapCheckedVersion": "v0.13.1",
   "license": null,
   "permissionRef": null,
   "sourceUrl": null,
