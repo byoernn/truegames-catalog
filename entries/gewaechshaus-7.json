@@ -37,7 +37,7 @@
   "cover": "assets/gewaechshaus-7/cover-2.webp",
   "screenshots": [
     "assets/gewaechshaus-7/1-3.webp",
-    "assets/gewaechshaus-7/2-3.webp",
+    "assets/gewaechshaus-7/2-4.webp",
     "assets/gewaechshaus-7/3-3.webp",
     "assets/gewaechshaus-7/4-3.webp",
     "assets/gewaechshaus-7/5-3.webp",
@@ -51,7 +51,7 @@
   "offline": true,
   "inGameAds": false,
   "iapCheckedAt": "2026-12-31",
-  "iapCheckedVersion": "v0.14.1",
+  "iapCheckedVersion": "v0.14.2",
   "license": null,
   "permissionRef": null,
   "sourceUrl": "https://github.com/byoernn/gewaechshaus-7",
