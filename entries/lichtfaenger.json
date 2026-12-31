@@ -38,7 +38,7 @@
   "screenshots": [
     "assets/lichtfaenger/1-2.webp",
     "assets/lichtfaenger/2-2.webp",
-    "assets/lichtfaenger/3-3.webp",
+    "assets/lichtfaenger/3-4.webp",
     "assets/lichtfaenger/4-2.webp",
     "assets/lichtfaenger/5-3.webp",
     "assets/lichtfaenger/6-2.webp",
@@ -53,7 +53,7 @@
   "offline": true,
   "inGameAds": false,
   "iapCheckedAt": "2026-12-31",
-  "iapCheckedVersion": "v0.21.1",
+  "iapCheckedVersion": "v0.21.2",
   "license": null,
   "permissionRef": null,
   "sourceUrl": null,
