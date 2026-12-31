@@ -1,0 +1,79 @@
+{
+  "id": "clocksmith",
+  "status": "active",
+  "type": "pwa",
+  "title": {
+    "de": "Clocksmith (Beta)",
+    "en": "Clocksmith (Beta)"
+  },
+  "description": {
+    "de": "Beta: spielbar, wächst noch. Lerne Uhrmacherei in 3D. In 48 Aufträgen setzt du Zahnräder, Federn, Pendel und Unruh ein, vom ersten Zahnrad bis zur Turmuhr. Eine Lernansicht zeigt jedes Teil in eigener Farbe. Im Konstruktionssaal baust du eigene Werke: Laufroboter, Gezeitenrechner, Zählwerke, einen marschierenden Zinnsoldaten oder einen Hund aus Zahnrädern. Dazu gibt es Vorlagen und 40 Prüfaufträge. Quer oder hochkant, mit Touch. Läuft offline. Geplant: ein Rechner für Übersetzungen und eine fachliche Prüfung.",
+    "en": "Beta: playable and still growing. Learn watchmaking in 3D. In 48 tasks you fit gears, springs, pendulums and balance wheels, from your first gear to a tower clock. A learning view gives every part its own colour. In the construction hall you build your own works: a walking robot, a tide calculator, counters, a marching tin soldier or a dog made of gears. Templates and 40 exams are included. Landscape or portrait, with touch. Works offline. Planned: a gear ratio calculator and a review by a watchmaker."
+  },
+  "tags": {
+    "de": [
+      "Beta",
+      "Uhrmacherei",
+      "Mechanik",
+      "3D",
+      "Bauen"
+    ],
+    "en": [
+      "Beta",
+      "Watchmaking",
+      "Mechanics",
+      "3D",
+      "Building"
+    ]
+  },
+  "categories": [
+    "lernen",
+    "denken"
+  ],
+  "developer": {
+    "name": "byoernn",
+    "url": "https://github.com/byoernn"
+  },
+  "isOwnTitle": true,
+  "icon": "assets/clocksmith/icon-512.webp",
+  "cover": "assets/clocksmith/cover.webp",
+  "screenshots": [
+    "assets/clocksmith/1.webp",
+    "assets/clocksmith/2.webp",
+    "assets/clocksmith/3.webp",
+    "assets/clocksmith/4.webp",
+    "assets/clocksmith/5.webp",
+    "assets/clocksmith/6.webp",
+    "assets/clocksmith/7.webp",
+    "assets/clocksmith/8.webp"
+  ],
+  "ageRating": {
+    "usk": 0
+  },
+  "durationMin": 10,
+  "orientation": "any",
+  "offline": true,
+  "inGameAds": false,
+  "iapCheckedAt": "2026-12-31",
+  "iapCheckedVersion": "v0.12.0",
+  "license": null,
+  "permissionRef": null,
+  "sourceUrl": null,
+  "hostedBy": "self",
+  "featured": false,
+  "addedAt": "2026-12-31",
+  "web": {
+    "url": "https://clocksmith.byoernn.workers.dev/",
+    "allowedHosts": [
+      "clocksmith.byoernn.workers.dev"
+    ],
+    "storageProfile": "entry-clocksmith"
+  },
+  "android": null,
+  "saveInfo": {
+    "de": "Nur auf diesem Gerät und auf Wunsch als Datei. Kein Upload.",
+    "en": "On this device only, and as a file if you like. No upload."
+  },
+  "hasDemoOrLite": false,
+  "truegamesProgress": true
+}
