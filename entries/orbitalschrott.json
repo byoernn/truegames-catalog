@@ -7,8 +7,8 @@
     "en": "Orbitalschrott (Beta)"
   },
   "description": {
-    "de": "Beta: spielbar, wächst noch. Dein Schlepper fängt Weltraumschrott mit einem Magnetring. Halte „Auswurf“ und lass im richtigen Moment los: Das Teil fliegt geradeaus und trifft den Felsen. 50 Wellen in 13 Abschnitten: vom Erdorbit über Saturnringe, Schredder und Magnetar, der deinen Ring umpolt, bis zum Großen Schredder. Unterwegs schützt du eine Raumstation, knackst Panzer und steuerst zwei Ringe. Bis zu drei Sterne je Welle. Nach Welle 16 öffnet der Endlosmodus mit Verbesserungen und einem neuen Lauf pro Tag. Spielstand als Datei. Quer oder hochkant, mit Touch oder Tastatur. Läuft offline.",
-    "en": "Beta: playable and still growing. Your tug catches space junk with a magnetic ring. Hold “Eject” and let go at the right moment: the part flies straight and hits the rock. 50 waves in 13 sections: from Earth orbit past Saturn’s rings, the shredder and a magnetar that reverses your ring to the Grand shredder. On the way you protect a space station, hit armoured rocks and pairs and steer two rings. Up to three stars per wave. After wave 16 endless mode opens, with upgrades and a new run every day. You can save your progress as a file. Landscape or portrait, touch or keyboard. Works offline."
+    "de": "Beta: spielbar, wächst noch. Dein Schlepper fängt Weltraumschrott mit einem Magnetring. Halte „Auswurf“ und lass im richtigen Moment los: Das Teil fliegt geradeaus und trifft den Felsen. 50 Wellen in 13 Abschnitten: vom Erdorbit über Saturnringe, Schredder und Magnetar, der deinen Ring umpolt, bis zum Großen Schredder. Unterwegs schützt du eine Raumstation, knackst Panzer und steuerst zwei Ringe. Bis zu drei Sterne je Welle. Nach Welle 16 öffnet der Endlosmodus mit Verbesserungen und Tageslauf. Mit Musik. Spielstand als Datei. Quer oder hochkant, mit Touch oder Tastatur. Läuft offline.",
+    "en": "Beta: playable and still growing. Your tug catches space junk with a magnetic ring. Hold “Eject” and let go at the right moment: the part flies straight and hits the rock. 50 waves in 13 sections: from Earth orbit past Saturn’s rings, the shredder and a magnetar that reverses your ring to the Grand shredder. On the way you protect a space station, hit armoured rocks and pairs and steer two rings. With music. Up to three stars per wave. After wave 16 endless mode opens, with upgrades and a new run every day. Save your progress as a file. Landscape or portrait, touch or keyboard. Works offline."
   },
   "tags": {
     "de": [
@@ -52,7 +52,7 @@
   "offline": true,
   "inGameAds": false,
   "iapCheckedAt": "2026-12-31",
-  "iapCheckedVersion": "v0.21.0",
+  "iapCheckedVersion": "v0.22.0",
   "license": null,
   "permissionRef": null,
   "sourceUrl": null,
