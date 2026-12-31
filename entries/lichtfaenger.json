@@ -7,8 +7,8 @@
     "en": "Lichtfänger (Beta)"
   },
   "description": {
-    "de": "Beta: spielbar, wächst noch. Du trägst wenige Lichter durch einen dunklen Wald. Gib einer Knospe Licht, dann wächst ein Blatt über den Abgrund. Hol das Licht zurück und spring, bevor das Blatt vergeht. Sechs Level und dazu Räume in Samenwald, Flüstermoor und Wurzelhallen, mit Lichtbaum, Trugbildern und Aufwind. Ein Sturz kostet nur den letzten Sprung. Den Spielstand kannst du als Datei sichern. Quer oder hochkant, mit Touch oder Tastatur. Läuft offline. Geplant: weitere Level. Level können sich noch ändern.",
-    "en": "Beta: playable and still growing. You carry a few lights through a dark forest. Give light to a bud and a leaf grows across the gap. Take the light back and jump before the leaf fades. Six levels plus rooms in Seed Forest, Whisper Moor and Root Halls, with a tree of light, mirages and updraughts. A fall costs only your last jump. You can save your progress as a file. Landscape or portrait, touch or keyboard. Works offline. Planned: more levels. Levels may still change."
+    "de": "Beta: spielbar, wächst noch. Du trägst wenige Lichter durch einen dunklen Wald. Gib einer Knospe Licht, dann wächst ein Blatt über den Abgrund. Hol das Licht zurück und spring, bevor das Blatt vergeht. Dreizehn Level und dazu Räume in Samenwald, Flüstermoor und Wurzelhallen, mit Lichtbäumen, Trugbildern am Teich, Dornen, Leitern aus Blättern und Flügen im Aufwind. Ein Sturz kostet nur den letzten Sprung. Den Spielstand kannst du als Datei sichern. Quer oder hochkant, mit Touch oder Tastatur. Läuft offline. Level können sich noch ändern.",
+    "en": "Beta: playable and still growing. You carry a few lights through a dark forest. Give light to a bud and a leaf grows across the gap. Take the light back and jump before the leaf fades. Thirteen levels plus rooms in Seed Forest, Whisper Moor and Root Halls, with trees of light, mirages on the pond, thorns, ladders of leaves and flights on updraughts. A fall costs only your last jump. You can save your progress as a file. Landscape or portrait, touch or keyboard. Works offline. Levels may still change."
   },
   "tags": {
     "de": [
@@ -38,11 +38,11 @@
   "screenshots": [
     "assets/lichtfaenger/1-2.webp",
     "assets/lichtfaenger/2-2.webp",
-    "assets/lichtfaenger/3-2.webp",
+    "assets/lichtfaenger/3-3.webp",
     "assets/lichtfaenger/4-2.webp",
-    "assets/lichtfaenger/5-2.webp",
+    "assets/lichtfaenger/5-3.webp",
     "assets/lichtfaenger/6-2.webp",
-    "assets/lichtfaenger/7-2.webp",
+    "assets/lichtfaenger/7-3.webp",
     "assets/lichtfaenger/8-2.webp"
   ],
   "ageRating": {
@@ -52,8 +52,8 @@
   "orientation": "any",
   "offline": true,
   "inGameAds": false,
-  "iapCheckedAt": "2026-12-30",
-  "iapCheckedVersion": "v0.14.0",
+  "iapCheckedAt": "2026-12-31",
+  "iapCheckedVersion": "v0.21.1",
   "license": null,
   "permissionRef": null,
   "sourceUrl": null,
