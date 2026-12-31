@@ -7,8 +7,8 @@
     "en": "Letzter Befehl (Beta)"
   },
   "description": {
-    "de": "Beta: spielbar, wächst noch. Taktik in Tusche: Plane zehn Sekunden, dann läuft alles gleichzeitig. Deine Maschinen treten im Turnier der acht Siegel an. Der Späher leuchtet, das Geschütz trifft, doch jedes Licht verrät auch dich. Halte zwei Sekunden lang den Schalter, bevor Turm und Patrouillen dich stoppen. Der Fuchs lockt den Turm mit einem Trugbild, die Schildkröte fängt einen Schuss ab. Nach sieben Kapiteln warten Turnierarena, Wehr und Fabrikhof mit fahrendem Zug auf zwei Stufen. Ein Probelauf zeigt den Plan. Quer oder hochkant, läuft offline. Geplant: weitere Maschinen und Schauplätze.",
-    "en": "Beta: playable and still growing. Tactics in ink: plan ten seconds, then everything runs at once. Your machines compete in the Tournament of the Eight Seals. The scout lights the target and the gun hits it, but every light gives you away too. Hold the switch for two seconds before the tower and patrols stop you. The fox lures the tower with a decoy, the turtle stops one shot. After seven chapters, the Tournament Arena, the Weir and the Works Yard with its moving train await on two levels. A test run previews your plan. Landscape or portrait, works offline. Planned: more machines and arenas."
+    "de": "Beta: spielbar, wächst noch. Taktik in Tusche: Plane zehn Sekunden, dann läuft alles gleichzeitig. Deine Maschinen treten im Turnier der acht Siegel an. Der Späher leuchtet, das Geschütz trifft, doch jedes Licht verrät auch dich. Halte zwei Sekunden lang den Schalter, bevor Turm und Patrouillen dich stoppen. Der Fuchs lockt den Turm mit einem Trugbild, die Schildkröte fängt einen Schuss ab. Sieben Kapitel führen ein, dann warten Turnierarena, Wehr und Fabrikhof auf zwei Stufen. Jeder Sieg bringt bis zu drei Sterne. Quer oder hochkant, läuft offline. Geplant: weitere Maschinen und Orte.",
+    "en": "Beta: playable and still growing. Tactics in ink: plan ten seconds, then everything runs at once. Your machines compete in the Tournament of the Eight Seals. The scout lights the target and the gun hits it, but every light gives you away too. Hold the switch for two seconds before the tower and patrols stop you. The fox lures the tower with a decoy, the turtle stops one shot. After seven chapters, the Tournament Arena, the Weir and the Works Yard await on two levels. Every win earns up to three stars. Landscape or portrait, works offline. Planned: more machines and arenas."
   },
   "tags": {
     "de": [
@@ -35,14 +35,14 @@
   "icon": "assets/letzter-befehl/icon-512.webp",
   "cover": "assets/letzter-befehl/cover.webp",
   "screenshots": [
-    "assets/letzter-befehl/1.webp",
-    "assets/letzter-befehl/2.webp",
-    "assets/letzter-befehl/3.webp",
-    "assets/letzter-befehl/4.webp",
-    "assets/letzter-befehl/5.webp",
-    "assets/letzter-befehl/6.webp",
-    "assets/letzter-befehl/7.webp",
-    "assets/letzter-befehl/8.webp"
+    "assets/letzter-befehl/1-2.webp",
+    "assets/letzter-befehl/2-2.webp",
+    "assets/letzter-befehl/3-2.webp",
+    "assets/letzter-befehl/4-2.webp",
+    "assets/letzter-befehl/5-2.webp",
+    "assets/letzter-befehl/6-2.webp",
+    "assets/letzter-befehl/7-2.webp",
+    "assets/letzter-befehl/8-2.webp"
   ],
   "ageRating": {
     "usk": 6
@@ -52,7 +52,7 @@
   "offline": true,
   "inGameAds": false,
   "iapCheckedAt": "2026-12-31",
-  "iapCheckedVersion": "v0.7.1",
+  "iapCheckedVersion": "v0.8.0",
   "license": null,
   "permissionRef": null,
   "sourceUrl": null,
